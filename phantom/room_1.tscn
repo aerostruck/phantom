@@ -8,6 +8,19 @@
 [ext_resource type="Texture2D" uid="uid://blmmvsvh1tyik" path="res://Assets/pixil-layer-Layer 1 (10).png" id="6_2nb8s"]
 [ext_resource type="FontFile" uid="uid://2v2wepykf1yh" path="res://Fonts/Orbitron/static/Orbitron-ExtraBold.ttf" id="6_hrfef"]
 [ext_resource type="Script" uid="uid://cj6levx63tucd" path="res://l_1p_1_trigger.gd" id="7_gg573"]
+[ext_resource type="Script" uid="uid://b0lvter2lobua" path="res://l_1p_1_screen.gd" id="7_r68c7"]
+[ext_resource type="Texture2D" uid="uid://cgiwi5ihiv55b" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d.png" id="8_brh18"]
+[ext_resource type="Texture2D" uid="uid://m35k1xao473v" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy.png" id="9_4v1oy"]
+[ext_resource type="Texture2D" uid="uid://boo1nvubgvuwy" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 2.png" id="10_xwr4s"]
+[ext_resource type="Texture2D" uid="uid://chppl4d4xcl52" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 3.png" id="11_r68c7"]
+[ext_resource type="Texture2D" uid="uid://csucvjhbixgfp" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 4.png" id="12_h8my2"]
+[ext_resource type="Texture2D" uid="uid://ccwjixfgpcj0c" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 5.png" id="13_i2g5o"]
+[ext_resource type="Texture2D" uid="uid://1rc8e3wwqqpa" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 6.png" id="14_hgtg3"]
+[ext_resource type="Texture2D" uid="uid://c14unseygqfw1" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 7.png" id="15_26usr"]
+[ext_resource type="Texture2D" uid="uid://bvubn4ifqhnpj" path="res://Assets/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 8.png" id="16_5hbeb"]
+[ext_resource type="Texture2D" uid="uid://cjgkc43ql8db3" path="res://Assets/pixil-layer-Background (7).png" id="17_qy8wk"]
+[ext_resource type="Texture2D" uid="uid://bmrvluomubeqa" path="res://Assets/pixil-layer-Background (8).png" id="18_xwr4s"]
+[ext_resource type="Texture2D" uid="uid://8p1qiymvsn1j" path="res://Assets/pixil-layer-Background (9).png" id="19_r68c7"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -6974,10 +6987,12 @@ fill_from = Vector2(0.5, 0.5)
 fill_to = Vector2(0.9804348, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r68c7"]
-bg_color = Color(0.105882354, 0.105882354, 0.105882354, 1)
+bg_color = Color(0.11764706, 0.21568628, 0.2509804, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hrfef"]
-bg_color = Color(0.61135995, 0.6113595, 0.6113596, 1)
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4q6lh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r63ts"]
 size = Vector2(32.5, 33)
@@ -7036,26 +7051,26 @@ shape = SubResource("RectangleShape2D_2nb8s")
 position = Vector2(129, 113)
 scale = Vector2(0.5151361, 0.43961456)
 color = Color(0.68477565, 0.68477565, 0.68477565, 1)
-energy = 0.48
+energy = 1.9
 shadow_filter_smooth = 1.6
 texture = SubResource("GradientTexture2D_gg573")
 texture_scale = 9.88
 
 [node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=620625335]
-visible = false
 editor_only = true
 
 [node name="L1P1 Screen" type="CanvasLayer" parent="." unique_id=1144328661]
-visible = false
+script = ExtResource("7_r68c7")
 
 [node name="Panel" type="Panel" parent="L1P1 Screen" unique_id=580940230]
-offset_left = 29.0
-offset_top = 46.0
-offset_right = 1136.0
-offset_bottom = 620.0
+offset_left = 34.0
+offset_top = 47.0
+offset_right = 1141.0
+offset_bottom = 621.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_r68c7")
 
 [node name="Label" type="Label" parent="L1P1 Screen/Panel" unique_id=59409226]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 offset_left = 389.0
@@ -7073,10 +7088,111 @@ offset_left = 1050.0
 offset_top = 18.0
 offset_right = 1090.0
 offset_bottom = 53.0
-theme_override_colors/font_color = Color(0.11674119, 0.116740786, 0.116740875, 1)
+theme_override_colors/font_color = Color(0.5073463, 0.050612703, 0.15189838, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_hrfef")
 text = "X"
+
+[node name="Panel" type="Panel" parent="L1P1 Screen/Panel" unique_id=712095845]
+layout_mode = 0
+offset_left = 411.0
+offset_top = 112.0
+offset_right = 726.0
+offset_bottom = 532.0
+
+[node name="keypad" type="GridContainer" parent="L1P1 Screen/Panel" unique_id=1409099470]
+layout_mode = 0
+offset_left = 418.00003
+offset_top = 118.0
+offset_right = 1033.0
+offset_bottom = 948.0
+scale = Vector2(0.49138623, 0.49138623)
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 3
+
+[node name="keypad_1" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1924890619]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("8_brh18")
+
+[node name="keypad_2" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1249865582]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("9_4v1oy")
+
+[node name="keypad_3" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1757609509]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("10_xwr4s")
+
+[node name="keypad_4" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=568099326]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("11_r68c7")
+
+[node name="keypad_5" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2011252634]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("12_h8my2")
+
+[node name="keypad_6" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1632861971]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("13_i2g5o")
+
+[node name="keypad_7" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2009208273]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("14_hgtg3")
+
+[node name="keypad_8" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=722198802]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("15_26usr")
+
+[node name="keypad_9" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=411665520]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("16_5hbeb")
+
+[node name="keypad_0" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=561449450]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("17_qy8wk")
+
+[node name="keypad_CLR" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1212102991]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("18_xwr4s")
+
+[node name="keypad_OK" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2079136413]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
+icon = ExtResource("19_r68c7")
+
+[node name="Label2" type="Label" parent="L1P1 Screen/Panel" unique_id=1992839]
+layout_mode = 0
+offset_left = 487.0
+offset_top = 47.0
+offset_right = 653.0
+offset_bottom = 102.0
+theme_override_font_sizes/font_size = 40
+text = "__ __ __ __"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="L1P1 Trigger" type="Area2D" parent="." unique_id=643814278 node_paths=PackedStringArray("popup_screen")]
 position = Vector2(-1, -1)
