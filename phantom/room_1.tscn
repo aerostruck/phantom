@@ -21,6 +21,10 @@
 [ext_resource type="Texture2D" uid="uid://cjgkc43ql8db3" path="res://Assets/pixil-layer-Background (7).png" id="17_qy8wk"]
 [ext_resource type="Texture2D" uid="uid://bmrvluomubeqa" path="res://Assets/pixil-layer-Background (8).png" id="18_xwr4s"]
 [ext_resource type="Texture2D" uid="uid://8p1qiymvsn1j" path="res://Assets/pixil-layer-Background (9).png" id="19_r68c7"]
+[ext_resource type="Texture2D" uid="uid://dsb31tmpj47x" path="res://Assets/pixil-layer-Layer 2 (10).png" id="22_i2g5o"]
+[ext_resource type="FontFile" uid="uid://cbwon5vgw6g2x" path="res://Fonts/Teko/static/Teko-Medium.ttf" id="23_26usr"]
+[ext_resource type="Texture2D" uid="uid://bteat7316xv45" path="res://Assets/pixil-layer-Layer 2 (9).png" id="23_hgtg3"]
+[ext_resource type="FontFile" uid="uid://d30us47r5vr8q" path="res://Fonts/Teko/Teko-VariableFont_wght.ttf" id="24_5hbeb"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -7048,7 +7052,7 @@ scale = Vector2(0.42466635, 0.4544577)
 shape = SubResource("RectangleShape2D_2nb8s")
 
 [node name="PointLight2D" type="PointLight2D" parent="Player" unique_id=2028588572]
-position = Vector2(129, 113)
+position = Vector2(156.1208, 113.157326)
 scale = Vector2(0.5151361, 0.43961456)
 color = Color(0.68477565, 0.68477565, 0.68477565, 1)
 energy = 1.9
@@ -7059,8 +7063,69 @@ texture_scale = 9.88
 [node name="DirectionalLight2D" type="DirectionalLight2D" parent="." unique_id=620625335]
 editor_only = true
 
-[node name="L1P1 Screen" type="CanvasLayer" parent="." unique_id=1144328661]
+[node name="Collectible" type="CanvasLayer" parent="." unique_id=1047743388]
+
+[node name="item_1" type="Sprite2D" parent="Collectible" unique_id=647796304]
+visible = false
+position = Vector2(72, 71.5)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
+[node name="item_2" type="Sprite2D" parent="Collectible" unique_id=1593093648]
+visible = false
+position = Vector2(120.00001, 71)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
+[node name="item_3" type="Sprite2D" parent="Collectible" unique_id=1190209995]
+visible = false
+position = Vector2(169, 71.00001)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
+[node name="item_4" type="Sprite2D" parent="Collectible" unique_id=2018099736]
+visible = false
+position = Vector2(215.00002, 71.00001)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
+[node name="item_5" type="Sprite2D" parent="Collectible" unique_id=1603003714]
+visible = false
+position = Vector2(261, 72.00001)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
+[node name="collectible_1" type="Sprite2D" parent="Collectible" unique_id=657048329]
+position = Vector2(72.163185, 71.163185)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="collectible_2" type="Sprite2D" parent="Collectible" unique_id=1102999303]
+position = Vector2(120.00001, 71)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="collectible_3" type="Sprite2D" parent="Collectible" unique_id=1803315796]
+position = Vector2(169, 71)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="collectible_4" type="Sprite2D" parent="Collectible" unique_id=440395458]
+position = Vector2(215.00002, 71)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="collectible_5" type="Sprite2D" parent="Collectible" unique_id=158415462]
+position = Vector2(261, 72)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="L1P1 Screen" type="CanvasLayer" parent="." unique_id=1144328661 node_paths=PackedStringArray("display", "grid", "achievement_label")]
+visible = false
 script = ExtResource("7_r68c7")
+display = NodePath("Panel/Label2")
+grid = NodePath("Panel/keypad")
+achievement_label = NodePath("Panel/Label3")
 
 [node name="Panel" type="Panel" parent="L1P1 Screen" unique_id=580940230]
 offset_left = 34.0
@@ -7095,89 +7160,89 @@ text = "X"
 
 [node name="Panel" type="Panel" parent="L1P1 Screen/Panel" unique_id=712095845]
 layout_mode = 0
-offset_left = 411.0
-offset_top = 112.0
-offset_right = 726.0
-offset_bottom = 532.0
+offset_left = 407.0
+offset_top = 83.0
+offset_right = 722.0
+offset_bottom = 503.0
 
 [node name="keypad" type="GridContainer" parent="L1P1 Screen/Panel" unique_id=1409099470]
 layout_mode = 0
-offset_left = 418.00003
-offset_top = 118.0
-offset_right = 1033.0
-offset_bottom = 948.0
+offset_left = 414.00003
+offset_top = 89.0
+offset_right = 1029.0
+offset_bottom = 919.0
 scale = Vector2(0.49138623, 0.49138623)
 theme_override_constants/h_separation = 12
 theme_override_constants/v_separation = 12
 columns = 3
 
-[node name="keypad_1" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1924890619]
+[node name="1" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1924890619]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("8_brh18")
 
-[node name="keypad_2" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1249865582]
+[node name="2" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1249865582]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("9_4v1oy")
 
-[node name="keypad_3" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1757609509]
+[node name="3" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1757609509]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("10_xwr4s")
 
-[node name="keypad_4" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=568099326]
+[node name="4" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=568099326]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("11_r68c7")
 
-[node name="keypad_5" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2011252634]
+[node name="5" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2011252634]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("12_h8my2")
 
-[node name="keypad_6" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1632861971]
+[node name="6" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1632861971]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("13_i2g5o")
 
-[node name="keypad_7" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2009208273]
+[node name="7" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2009208273]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("14_hgtg3")
 
-[node name="keypad_8" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=722198802]
+[node name="8" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=722198802]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("15_26usr")
 
-[node name="keypad_9" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=411665520]
+[node name="9" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=411665520]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("16_5hbeb")
 
-[node name="keypad_0" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=561449450]
+[node name="0" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=561449450]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("17_qy8wk")
 
-[node name="keypad_CLR" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1212102991]
+[node name="CLR" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=1212102991]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
 icon = ExtResource("18_xwr4s")
 
-[node name="keypad_OK" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2079136413]
+[node name="OK" type="Button" parent="L1P1 Screen/Panel/keypad" unique_id=2079136413]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxEmpty_4q6lh")
@@ -7185,14 +7250,26 @@ icon = ExtResource("19_r68c7")
 
 [node name="Label2" type="Label" parent="L1P1 Screen/Panel" unique_id=1992839]
 layout_mode = 0
-offset_left = 487.0
-offset_top = 47.0
-offset_right = 653.0
-offset_bottom = 102.0
+offset_left = 483.0
+offset_top = 18.0
+offset_right = 649.0
+offset_bottom = 73.0
+theme_override_fonts/font = ExtResource("23_26usr")
 theme_override_font_sizes/font_size = 40
-text = "__ __ __ __"
+text = "_ _ _ _"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="L1P1 Screen/Panel" unique_id=799183210]
+visible = false
+layout_mode = 0
+offset_left = 422.0
+offset_top = 500.0
+offset_right = 716.0
+offset_bottom = 572.0
+theme_override_fonts/font = ExtResource("24_5hbeb")
+theme_override_font_sizes/font_size = 50
+text = "YOU RECIVED A TOKEN!"
 
 [node name="L1P1 Trigger" type="Area2D" parent="." unique_id=643814278 node_paths=PackedStringArray("popup_screen")]
 position = Vector2(-1, -1)
@@ -7203,5 +7280,6 @@ popup_screen = NodePath("../L1P1 Screen")
 position = Vector2(146.75, 538.5)
 shape = SubResource("RectangleShape2D_r63ts")
 
+[connection signal="unlocked" from="L1P1 Screen" to="Collectible/item_1" method="show"]
 [connection signal="pressed" from="L1P1 Screen/Panel/Button" to="L1P1 Trigger" method="_on_button_pressed"]
 [connection signal="mouse_entered" from="L1P1 Trigger" to="L1P1 Trigger" method="_on_mouse_entered"]
