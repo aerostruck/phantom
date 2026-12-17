@@ -2,12 +2,13 @@ extends CanvasLayer
 
 signal unlocked
 
-@export var correct: String = "1234"
+@export var correct: String = "3489"
 @export var display: Label
 @export var grid: GridContainer
 @export var achievement_label: Label
 
 var entered: String = ""
+var is_unlocked: bool = false
 
 func _ready() -> void:
 	achievement_label.visible = false
@@ -17,6 +18,8 @@ func _ready() -> void:
 			button.pressed.connect(_on_key_pressed.bind(String(button.name)))
 			
 func _on_key_pressed(key:String) -> void:
+	if is_unlocked:
+		return
 	if key == "CLR":
 		entered = ""
 		display.text = "__ __ __ __"
@@ -36,6 +39,7 @@ func _on_key_pressed(key:String) -> void:
 
 func _check_code() -> void:
 	if entered == correct:
+		is_unlocked = true
 		display.text = "OPEN"
 		unlocked.emit()
 		achievement_label.visible = true

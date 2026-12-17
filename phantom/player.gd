@@ -32,3 +32,11 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	
+
+
+func _on_l_1p_2_trigger_mouse_entered() -> void:
+	pass # Replace with function body.
+
+
+func _on_l_1p_3_trigger_mouse_entered() -> void:
+	pass # Replace with function body.

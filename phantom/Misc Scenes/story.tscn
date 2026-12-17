@@ -8339,6 +8339,7 @@ text = "You are a master thief, and in recognition, you are invited to the world
 you are told that everyone must leave all of their belongings at the front, and then, suddenly, everything goes black.
 When you come to, you are in an empty room. All alone. All of sudden, there is a voice echoing in the room: “You have 10 
 minutes to solve the riddles, get the golden lockpick, and escape. Good luck.” "
+autowrap_mode = 2
 
 [node name="next" type="Button" parent="." unique_id=559776914]
 offset_left = 587.0
