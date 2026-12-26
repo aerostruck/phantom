@@ -31,8 +31,8 @@
 [ext_resource type="Script" uid="uid://4mb1cundb03t" path="res://l_1p_2_trigger.gd" id="27_qy8wk"]
 [ext_resource type="FontFile" uid="uid://bo7bf3uhlv4mh" path="res://Fonts/Teko/static/Teko-Bold.ttf" id="28_iaf28"]
 [ext_resource type="Script" uid="uid://bmmqb3nxfwqdq" path="res://l_1p_3_trigger.gd" id="30_iaf28"]
+[ext_resource type="Script" uid="uid://b1nqbkdrxoaj7" path="res://l_1p_3_screen.gd" id="31_nrnpa"]
 [ext_resource type="Texture2D" uid="uid://cofe0qmfauowi" path="res://Assets/Q.png" id="31_nx1xo"]
-[ext_resource type="Texture2D" uid="uid://wsbyjkhvgh43" path="res://Assets/images (1) (1).png" id="32_240qc"]
 [ext_resource type="Texture2D" uid="uid://dxwhcncr78umj" path="res://Assets/W.png" id="32_nrnpa"]
 [ext_resource type="Texture2D" uid="uid://b1wedx4n65chn" path="res://Assets/E.png" id="33_gl1dy"]
 [ext_resource type="Texture2D" uid="uid://6phssh1mmlt2" path="res://Assets/R1.png" id="34_bo68e"]
@@ -58,6 +58,10 @@
 [ext_resource type="Texture2D" uid="uid://b3fn5bc2iyc17" path="res://Assets/B.png" id="54_782sa"]
 [ext_resource type="Texture2D" uid="uid://d53uflohlnxp" path="res://Assets/N.png" id="55_31i4h"]
 [ext_resource type="Texture2D" uid="uid://ytcwiwq5npu1" path="res://Assets/M.png" id="56_rh1xb"]
+[ext_resource type="Texture2D" uid="uid://m0pqvyhgjfja" path="res://Assets/black-brain-symbol-icon-on-white-background-for-concepts-of-intelligence-and-mind-free-vector.png" id="59_nrnpa"]
+[ext_resource type="Script" uid="uid://iedcykven20s" path="res://l_1p_4_screen.gd" id="60_bo68e"]
+[ext_resource type="Script" uid="uid://bl67aq4fa6mov" path="res://l_1p_4_trigger.gd" id="60_gl1dy"]
+[ext_resource type="Texture2D" uid="uid://eorbfiejl6tq" path="res://Assets/pngtree-green-check-mark-icon-design-template-vector-png-image_3136287.png" id="61_81lb2"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -7088,6 +7092,15 @@ size = Vector2(55, 70)
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vgpsb"]
 light_mode = 2
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_81lb2"]
+bg_color = Color(0.076374896, 0.3219162, 0.55430377, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bo68e"]
+size = Vector2(56, 70.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_81lb2"]
+size = Vector2(56.5, 71.5)
+
 [node name="Level1" type="Node2D" unique_id=1737200685]
 
 [node name="SolidBlack_svg" type="Sprite2D" parent="." unique_id=314551952]
@@ -7207,11 +7220,19 @@ position = Vector2(261, 72)
 scale = Vector2(0.30233124, 0.30233124)
 texture = ExtResource("23_hgtg3")
 
-[node name="leveltimer" type="Label" parent="Collectible" unique_id=1899450646]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="leveltimer" type="Label" parent="Collectible" unique_id=1899450646 node_paths=PackedStringArray("timer")]
+offset_left = 523.0
+offset_top = 34.0
+offset_right = 630.0
+offset_bottom = 81.0
+theme_override_fonts/font = ExtResource("6_hrfef")
+theme_override_font_sizes/font_size = 34
 text = "10:00"
+horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("9_lf4f1")
+timer = NodePath("Timer")
+game_over = "uid://wxojlgwc1660"
 
 [node name="Timer" type="Timer" parent="Collectible/leveltimer" unique_id=565901890]
 wait_time = 600.0
@@ -7560,7 +7581,12 @@ theme_override_fonts/font = ExtResource("23_5hbeb")
 theme_override_font_sizes/font_size = 31
 text = "9"
 
-[node name="L1P3 Screen" type="CanvasLayer" parent="." unique_id=620840423]
+[node name="L1P3 Screen" type="CanvasLayer" parent="." unique_id=620840423 node_paths=PackedStringArray("display", "grid", "achievement_label")]
+visible = false
+script = ExtResource("31_nrnpa")
+display = NodePath("Panel/text")
+grid = NodePath("Panel/VBoxContainer")
+achievement_label = NodePath("Label3")
 
 [node name="Panel" type="Panel" parent="L1P3 Screen" unique_id=327791377]
 offset_left = 34.0
@@ -7581,7 +7607,7 @@ theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_hrfef")
 text = "X"
 
-[node name="Label" type="Label" parent="L1P3 Screen/Panel" unique_id=1495907256]
+[node name="text" type="Label" parent="L1P3 Screen/Panel" unique_id=1495907256]
 layout_mode = 0
 offset_left = 399.0
 offset_top = 73.0
@@ -7590,6 +7616,8 @@ offset_bottom = 128.0
 theme_override_fonts/font = ExtResource("23_5hbeb")
 theme_override_font_sizes/font_size = 55
 text = "__ __ __ __ __"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Panel" type="Panel" parent="L1P3 Screen/Panel" unique_id=1779712577]
 layout_mode = 0
@@ -7725,6 +7753,16 @@ icon = ExtResource("55_31i4h")
 layout_mode = 2
 icon = ExtResource("56_rh1xb")
 
+[node name="Label3" type="Label" parent="L1P3 Screen" unique_id=2115210301]
+visible = false
+offset_left = 422.0
+offset_top = 500.0
+offset_right = 716.0
+offset_bottom = 572.0
+theme_override_fonts/font = ExtResource("24_5hbeb")
+theme_override_font_sizes/font_size = 50
+text = "YOU RECIVED A TOKEN!"
+
 [node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=879848920]
 
 [node name="Hover_Icon_1" type="Sprite2D" parent="StaticBody2D3" unique_id=96120710]
@@ -7748,9 +7786,294 @@ shape = SubResource("RectangleShape2D_lf4f1")
 [node name="Images(1)(1)" type="Sprite2D" parent="." unique_id=1216224354]
 self_modulate = Color(1, 1, 1, 0.1254902)
 material = SubResource("CanvasItemMaterial_vgpsb")
-position = Vector2(641, 392.99997)
-scale = Vector2(0.0677083, 0.0677083)
-texture = ExtResource("32_240qc")
+position = Vector2(644, 396)
+scale = Vector2(0.035895005, 0.035895005)
+texture = ExtResource("59_nrnpa")
+
+[node name="L1P4 Screen" type="CanvasLayer" parent="." unique_id=620953921 node_paths=PackedStringArray("question_1", "question_2", "question_3", "question_4", "answer_1", "answer_2", "answer_3", "answer_4", "check_1", "check_2", "check_3", "check_4")]
+script = ExtResource("60_bo68e")
+question_1 = NodePath("Panel/Q1")
+question_2 = NodePath("Panel/Q2")
+question_3 = NodePath("Panel/Q3")
+question_4 = NodePath("Panel/Q4")
+answer_1 = NodePath("Panel/Q1/Q1A3(A)")
+answer_2 = NodePath("Panel/Q2/Q2A2(A)")
+answer_3 = NodePath("Panel/Q3/Q3A2(A)")
+answer_4 = NodePath("Panel/Q4/Q4A4(A)")
+check_1 = NodePath("Panel/check_1")
+check_2 = NodePath("Panel/check_2")
+check_3 = NodePath("Panel/check_3")
+check_4 = NodePath("Panel/check_4")
+
+[node name="Panel" type="Panel" parent="L1P4 Screen" unique_id=323494929]
+offset_left = 34.0
+offset_top = 47.0
+offset_right = 1141.0
+offset_bottom = 621.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_r68c7")
+
+[node name="Button" type="Button" parent="L1P4 Screen/Panel" unique_id=405219077]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 1050.0
+offset_top = 18.0
+offset_right = 1090.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0.5073463, 0.050612703, 0.15189838, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_hrfef")
+text = "X"
+
+[node name="Panel" type="Panel" parent="L1P4 Screen/Panel" unique_id=748730323]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 253.0
+offset_right = 979.0
+offset_bottom = 535.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_5rirt")
+
+[node name="text_1" type="Label" parent="L1P4 Screen/Panel" unique_id=1963501071]
+layout_mode = 0
+offset_left = 328.0
+offset_top = 30.0
+offset_right = 790.0
+offset_bottom = 201.0
+theme_override_fonts/font = ExtResource("24_5hbeb")
+theme_override_font_sizes/font_size = 48
+text = "Answer the questions.
+2 Right = 1 Token
+4 Right = 2 Tokens"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Q1" type="Label" parent="L1P4 Screen/Panel" unique_id=1481514073]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 262.0
+offset_right = 535.0
+offset_bottom = 311.0
+theme_override_fonts/font = ExtResource("23_5hbeb")
+theme_override_font_sizes/font_size = 22
+text = "Most common time limit for an escape room?"
+autowrap_mode = 2
+
+[node name="Q1A1" type="Button" parent="L1P4 Screen/Panel/Q1" unique_id=779959746]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 54.0
+offset_right = 128.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "40 minutes"
+
+[node name="Q1A2" type="Button" parent="L1P4 Screen/Panel/Q1" unique_id=906758389]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 54.0
+offset_right = 275.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " 50 minutes"
+
+[node name="Q1A3(A)" type="Button" parent="L1P4 Screen/Panel/Q1" unique_id=1186804641]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 89.0
+offset_right = 128.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " 60 minutes"
+
+[node name="Q1A4" type="Button" parent="L1P4 Screen/Panel/Q1" unique_id=2042191813]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 89.0
+offset_right = 275.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " 30 minutes"
+
+[node name="Q2" type="Label" parent="L1P4 Screen/Panel" unique_id=135500880]
+layout_mode = 0
+offset_left = 579.0
+offset_top = 262.0
+offset_right = 842.0
+offset_bottom = 311.0
+theme_override_fonts/font = ExtResource("23_5hbeb")
+theme_override_font_sizes/font_size = 22
+text = "What's a \"red herring\" in an escape room?"
+autowrap_mode = 2
+
+[node name="Q2A1" type="Button" parent="L1P4 Screen/Panel/Q2" unique_id=545696746]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 54.0
+offset_right = 128.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " Secret Escape"
+
+[node name="Q2A2(A)" type="Button" parent="L1P4 Screen/Panel/Q2" unique_id=1207671]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 54.0
+offset_right = 275.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " Distraction"
+
+[node name="Q2A3" type="Button" parent="L1P4 Screen/Panel/Q2" unique_id=944520939]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 89.0
+offset_right = 128.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " Clock Reset"
+
+[node name="Q2A4" type="Button" parent="L1P4 Screen/Panel/Q2" unique_id=1149719862]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 89.0
+offset_right = 275.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " Skip
+"
+
+[node name="Q3" type="Label" parent="L1P4 Screen/Panel" unique_id=644200399]
+layout_mode = 0
+offset_left = 272.0
+offset_top = 402.0
+offset_right = 535.0
+offset_bottom = 451.0
+theme_override_fonts/font = ExtResource("23_5hbeb")
+theme_override_font_sizes/font_size = 20
+text = "How many total combinations exist for a 4 digit (0-9) lock?"
+autowrap_mode = 2
+
+[node name="Q3A1" type="Button" parent="L1P4 Screen/Panel/Q3" unique_id=766901337]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 54.0
+offset_right = 128.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "100"
+
+[node name="Q3A2(A)" type="Button" parent="L1P4 Screen/Panel/Q3" unique_id=673869371]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 54.0
+offset_right = 275.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "1,000"
+
+[node name="Q3A3" type="Button" parent="L1P4 Screen/Panel/Q3" unique_id=481683976]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 89.0
+offset_right = 128.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "4,000"
+
+[node name="Q3A4" type="Button" parent="L1P4 Screen/Panel/Q3" unique_id=1796338775]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 89.0
+offset_right = 275.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "40,000"
+
+[node name="Q4" type="Label" parent="L1P4 Screen/Panel" unique_id=119012997]
+layout_mode = 0
+offset_left = 579.0
+offset_top = 402.0
+offset_right = 842.0
+offset_bottom = 451.0
+theme_override_fonts/font = ExtResource("23_5hbeb")
+theme_override_font_sizes/font_size = 22
+text = "What is a \"cipher\" in an escape room?"
+autowrap_mode = 2
+
+[node name="Q4A1" type="Button" parent="L1P4 Screen/Panel/Q4" unique_id=1836671008]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 54.0
+offset_right = 128.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "Metal Chain	"
+
+[node name="Q4A2" type="Button" parent="L1P4 Screen/Panel/Q4" unique_id=146107263]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 54.0
+offset_right = 275.0
+offset_bottom = 85.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "Scorekeeper"
+
+[node name="Q4A3" type="Button" parent="L1P4 Screen/Panel/Q4" unique_id=532929880]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 89.0
+offset_right = 128.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = "Battery Pack"
+
+[node name="Q4A4(A)" type="Button" parent="L1P4 Screen/Panel/Q4" unique_id=1140428429]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 89.0
+offset_right = 275.0
+offset_bottom = 120.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_81lb2")
+text = " Shifting Numbers
+"
+
+[node name="check_1" type="Sprite2D" parent="L1P4 Screen/Panel" unique_id=868429833]
+position = Vector2(389, 364)
+scale = Vector2(0.1388889, 0.1388889)
+texture = ExtResource("61_81lb2")
+
+[node name="check_3" type="Sprite2D" parent="L1P4 Screen/Panel" unique_id=1698348958]
+position = Vector2(512, 465.00003)
+scale = Vector2(0.1388889, 0.1388889)
+texture = ExtResource("61_81lb2")
+
+[node name="check_4" type="Sprite2D" parent="L1P4 Screen/Panel" unique_id=556089873]
+position = Vector2(864, 503)
+scale = Vector2(0.1388889, 0.1388889)
+texture = ExtResource("61_81lb2")
+
+[node name="check_2" type="Sprite2D" parent="L1P4 Screen/Panel" unique_id=1681782707]
+position = Vector2(845, 327)
+scale = Vector2(0.1388889, 0.1388889)
+texture = ExtResource("61_81lb2")
+
+[node name="L1P4 Trigger" type="Area2D" parent="." unique_id=1026330005 node_paths=PackedStringArray("popup_screen")]
+script = ExtResource("60_gl1dy")
+popup_screen = NodePath("../L1P4 Screen")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="L1P4 Trigger" unique_id=718179949]
+position = Vector2(756, 240.75)
+shape = SubResource("RectangleShape2D_bo68e")
+
+[node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=467019256]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D4" unique_id=595955722]
+position = Vector2(755, 241)
+scale = Vector2(0.13108103, 0.13108103)
+texture = ExtResource("25_5hbeb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=141362152]
+position = Vector2(754.75, 240.25)
+shape = SubResource("RectangleShape2D_81lb2")
 
 [connection signal="unlocked" from="L1P1 Screen" to="Collectible/item_1" method="show"]
 [connection signal="pressed" from="L1P1 Screen/Panel/Button" to="L1P1 Trigger" method="_on_button_pressed"]
@@ -7759,7 +8082,11 @@ texture = ExtResource("32_240qc")
 [connection signal="unlocked" from="L1P2 Screen" to="Collectible/item_2" method="show"]
 [connection signal="pressed" from="L1P2 Screen/Panel/Button" to="L1P2 Trigger" method="_on_button_pressed"]
 [connection signal="mouse_entered" from="L1P2 Trigger" to="L1P2 Trigger" method="_on_mouse_entered"]
+[connection signal="unlocked" from="L1P3 Screen" to="Collectible/item_3" method="show"]
 [connection signal="pressed" from="L1P3 Screen/Panel/Button" to="L1P3 Trigger" method="_on_button_pressed"]
 [connection signal="mouse_entered" from="StaticBody2D3" to="L1P3 Trigger" method="_on_static_body_2d_3_mouse_entered"]
 [connection signal="mouse_entered" from="L1P3 Trigger" to="L1P3 Trigger" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="L1P3 Trigger" to="L1P3 Trigger" method="_on_mouse_exited"]
+[connection signal="pressed" from="L1P4 Screen/Panel/Button" to="L1P4 Trigger" method="_on_button_pressed"]
+[connection signal="mouse_entered" from="L1P4 Trigger" to="L1P4 Trigger" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="L1P4 Trigger" to="L1P4 Trigger" method="_on_mouse_exited"]
