@@ -1,9 +1,6 @@
 extends CanvasLayer
 
-@export var question_1: Label
-@export var question_2: Label
-@export var question_3: Label
-@export var question_4: Label
+signal unlocked
 
 @export var answer_1: Button
 @export var answer_2: Button
@@ -15,11 +12,18 @@ extends CanvasLayer
 @export var check_3: Sprite2D
 @export var check_4: Sprite2D
 
+var correct_count: int = 0
+@export var token_1: Sprite2D
+@export var token_2: Sprite2D
+
 func _ready() -> void:
 	check_1.visible = false
 	check_2.visible = false
 	check_3.visible = false
 	check_4.visible = false
+	token_1.visible = false
+	token_2.visible = false
+	
 
 	answer_1.pressed.connect(_on_correct_answer_pressed.bind(check_1))
 	answer_2.pressed.connect(_on_correct_answer_pressed.bind(check_2))
@@ -35,10 +39,16 @@ func _ready() -> void:
 	#for button in $Q4.get_children():
 		#button.add_to_group("Q4_Buttons")
 
-func _on_correct_answer_pressed(correct_btn: Button, clicked_btn: Button, checkmark: Sprite2D) -> void:
-	if correct_btn == clicked_btn:
-		checkmark.visible = true
-	else:
-		correct_btn.disabled = true
 
+func _on_correct_answer_pressed(checkmark: Sprite2D) -> void:
+	if checkmark.visible:
+		return
 	
+	checkmark.visible = true
+	correct_count += 1
+	
+	if correct_count == 2:
+		token_1.visible = true
+	elif correct_count == 4:
+		token_2.visible = true
+		unlocked.emit()

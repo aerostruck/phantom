@@ -62,6 +62,7 @@
 [ext_resource type="Script" uid="uid://iedcykven20s" path="res://l_1p_4_screen.gd" id="60_bo68e"]
 [ext_resource type="Script" uid="uid://bl67aq4fa6mov" path="res://l_1p_4_trigger.gd" id="60_gl1dy"]
 [ext_resource type="Texture2D" uid="uid://eorbfiejl6tq" path="res://Assets/pngtree-green-check-mark-icon-design-template-vector-png-image_3136287.png" id="61_81lb2"]
+[ext_resource type="Script" uid="uid://d08qsfvpv3ykj" path="res://area_2d.gd" id="63_7rrm1"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -7101,6 +7102,12 @@ size = Vector2(56, 70.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_81lb2"]
 size = Vector2(56.5, 71.5)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qwa26"]
+size = Vector2(53.5, 71.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_elmg0"]
+size = Vector2(55.5, 73)
+
 [node name="Level1" type="Node2D" unique_id=1737200685]
 
 [node name="SolidBlack_svg" type="Sprite2D" parent="." unique_id=314551952]
@@ -7195,6 +7202,12 @@ position = Vector2(261, 72.00001)
 scale = Vector2(0.15068495, 0.14695339)
 texture = ExtResource("22_i2g5o")
 
+[node name="item_6" type="Sprite2D" parent="Collectible" unique_id=1362138383]
+visible = false
+position = Vector2(307, 72)
+scale = Vector2(0.15068495, 0.14695339)
+texture = ExtResource("22_i2g5o")
+
 [node name="collectible_1" type="Sprite2D" parent="Collectible" unique_id=657048329]
 position = Vector2(72.163185, 71.163185)
 scale = Vector2(0.30233124, 0.30233124)
@@ -7217,6 +7230,11 @@ texture = ExtResource("23_hgtg3")
 
 [node name="collectible_5" type="Sprite2D" parent="Collectible" unique_id=158415462]
 position = Vector2(261, 72)
+scale = Vector2(0.30233124, 0.30233124)
+texture = ExtResource("23_hgtg3")
+
+[node name="collectible_6" type="Sprite2D" parent="Collectible" unique_id=1920879183]
+position = Vector2(307, 72)
 scale = Vector2(0.30233124, 0.30233124)
 texture = ExtResource("23_hgtg3")
 
@@ -7790,12 +7808,9 @@ position = Vector2(644, 396)
 scale = Vector2(0.035895005, 0.035895005)
 texture = ExtResource("59_nrnpa")
 
-[node name="L1P4 Screen" type="CanvasLayer" parent="." unique_id=620953921 node_paths=PackedStringArray("question_1", "question_2", "question_3", "question_4", "answer_1", "answer_2", "answer_3", "answer_4", "check_1", "check_2", "check_3", "check_4")]
+[node name="L1P4 Screen" type="CanvasLayer" parent="." unique_id=620953921 node_paths=PackedStringArray("answer_1", "answer_2", "answer_3", "answer_4", "check_1", "check_2", "check_3", "check_4", "token_1", "token_2")]
+visible = false
 script = ExtResource("60_bo68e")
-question_1 = NodePath("Panel/Q1")
-question_2 = NodePath("Panel/Q2")
-question_3 = NodePath("Panel/Q3")
-question_4 = NodePath("Panel/Q4")
 answer_1 = NodePath("Panel/Q1/Q1A3(A)")
 answer_2 = NodePath("Panel/Q2/Q2A2(A)")
 answer_3 = NodePath("Panel/Q3/Q3A2(A)")
@@ -7804,6 +7819,8 @@ check_1 = NodePath("Panel/check_1")
 check_2 = NodePath("Panel/check_2")
 check_3 = NodePath("Panel/check_3")
 check_4 = NodePath("Panel/check_4")
+token_1 = NodePath("../Collectible/item_4")
+token_2 = NodePath("../Collectible/item_5")
 
 [node name="Panel" type="Panel" parent="L1P4 Screen" unique_id=323494929]
 offset_left = 34.0
@@ -8074,6 +8091,26 @@ texture = ExtResource("25_5hbeb")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=141362152]
 position = Vector2(754.75, 240.25)
 shape = SubResource("RectangleShape2D_81lb2")
+
+[node name="StaticBody2D5" type="StaticBody2D" parent="." unique_id=1435433981]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D5" unique_id=811401820]
+position = Vector2(398.25, 715.75)
+shape = SubResource("RectangleShape2D_qwa26")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D5" unique_id=2125959925]
+position = Vector2(398, 715)
+scale = Vector2(0.13412161, 0.13412161)
+texture = ExtResource("25_5hbeb")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=356563858]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1503939801]
+script = ExtResource("63_7rrm1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2021128690]
+position = Vector2(398.25, 714.5)
+shape = SubResource("RectangleShape2D_elmg0")
 
 [connection signal="unlocked" from="L1P1 Screen" to="Collectible/item_1" method="show"]
 [connection signal="pressed" from="L1P1 Screen/Panel/Button" to="L1P1 Trigger" method="_on_button_pressed"]
