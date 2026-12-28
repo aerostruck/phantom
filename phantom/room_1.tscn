@@ -62,7 +62,16 @@
 [ext_resource type="Script" uid="uid://iedcykven20s" path="res://l_1p_4_screen.gd" id="60_bo68e"]
 [ext_resource type="Script" uid="uid://bl67aq4fa6mov" path="res://l_1p_4_trigger.gd" id="60_gl1dy"]
 [ext_resource type="Texture2D" uid="uid://eorbfiejl6tq" path="res://Assets/pngtree-green-check-mark-icon-design-template-vector-png-image_3136287.png" id="61_81lb2"]
-[ext_resource type="Script" uid="uid://d08qsfvpv3ykj" path="res://area_2d.gd" id="63_7rrm1"]
+[ext_resource type="Script" uid="uid://bcc51g74c1hm2" path="res://l_1p_5_screen.gd" id="63_r3qs7"]
+[ext_resource type="Texture2D" uid="uid://jku5knbrq0c" path="res://Assets/pixil-layer-Layer 2 (11).png" id="64_ph1nj"]
+[ext_resource type="Texture2D" uid="uid://dljb7jyexfjl2" path="res://Assets/pixil-layer-Background (24).png" id="65_0u5xp"]
+[ext_resource type="Texture2D" uid="uid://ox4w8wvdmlfo" path="res://Assets/pixil-layer-Background (18).png" id="66_ln6s0"]
+[ext_resource type="Texture2D" uid="uid://dxp80k3k68lt0" path="res://Assets/pixil-layer-Background (21).png" id="67_7roni"]
+[ext_resource type="Texture2D" uid="uid://cewx6m3n4d8br" path="res://Assets/pixil-layer-Background (25).png" id="68_grxou"]
+[ext_resource type="Texture2D" uid="uid://dugc7uk4w43fy" path="res://Assets/pixil-layer-Background (20).png" id="69_0lb7o"]
+[ext_resource type="Texture2D" uid="uid://cigooadgh25ci" path="res://Assets/pixil-layer-Background (22).png" id="70_gajik"]
+[ext_resource type="Texture2D" uid="uid://cb0a7eqsugnr" path="res://Assets/pixil-layer-Layer 2 (12).png" id="71_782sa"]
+[ext_resource type="Script" uid="uid://b76f72j2c4s8e" path="res://l_1p_5.gd" id="73_31i4h"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -7099,11 +7108,26 @@ bg_color = Color(0.076374896, 0.3219162, 0.55430377, 1)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bo68e"]
 size = Vector2(56, 70.5)
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_jh5x0"]
+light_mode = 2
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_81lb2"]
 size = Vector2(56.5, 71.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qwa26"]
 size = Vector2(53.5, 71.5)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_r3qs7"]
+light_mode = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rh1xb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7hmiy"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qbjcr"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_elmg0"]
 size = Vector2(55.5, 73)
@@ -8084,6 +8108,7 @@ shape = SubResource("RectangleShape2D_bo68e")
 [node name="StaticBody2D4" type="StaticBody2D" parent="." unique_id=467019256]
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D4" unique_id=595955722]
+material = SubResource("CanvasItemMaterial_jh5x0")
 position = Vector2(755, 241)
 scale = Vector2(0.13108103, 0.13108103)
 texture = ExtResource("25_5hbeb")
@@ -8099,16 +8124,175 @@ position = Vector2(398.25, 715.75)
 shape = SubResource("RectangleShape2D_qwa26")
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D5" unique_id=2125959925]
+material = SubResource("CanvasItemMaterial_r3qs7")
 position = Vector2(398, 715)
 scale = Vector2(0.13412161, 0.13412161)
 texture = ExtResource("25_5hbeb")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=356563858]
+[node name="L1P5 Screen" type="CanvasLayer" parent="." unique_id=356563858 node_paths=PackedStringArray("pipe", "status_label")]
+visible = false
+script = ExtResource("63_r3qs7")
+pipe = NodePath("Panel/Pipe_System")
+status_label = NodePath("Panel/status")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1503939801]
-script = ExtResource("63_7rrm1")
+[node name="Panel" type="Panel" parent="L1P5 Screen" unique_id=1965718282]
+offset_left = 34.0
+offset_top = 47.0
+offset_right = 1141.0
+offset_bottom = 621.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_r68c7")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2021128690]
+[node name="Button" type="Button" parent="L1P5 Screen/Panel" unique_id=1743175425]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 1050.0
+offset_top = 18.0
+offset_right = 1090.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0.5073463, 0.050612703, 0.15189838, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_hrfef")
+text = "X"
+
+[node name="Pipe_System" type="Control" parent="L1P5 Screen/Panel" unique_id=1069431475]
+anchors_preset = 0
+offset_left = 410.0
+offset_top = 136.0
+offset_right = 718.0
+offset_bottom = 447.0
+pivot_offset = Vector2(50, 50)
+
+[node name="Tile_1" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=2085562119]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("64_ph1nj")
+
+[node name="Tile_2" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=1707001602]
+layout_mode = 0
+offset_left = 104.0
+offset_right = 204.0
+offset_bottom = 100.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("65_0u5xp")
+
+[node name="Tile_3" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=1042627945]
+layout_mode = 0
+offset_left = 208.0
+offset_right = 308.0
+offset_bottom = 100.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("66_ln6s0")
+
+[node name="Tile_4" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=17187780]
+layout_mode = 0
+offset_top = 104.0
+offset_right = 100.0
+offset_bottom = 204.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("67_7roni")
+
+[node name="Tile_5" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=1748844116]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 104.0
+offset_right = 204.0
+offset_bottom = 204.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+
+[node name="Tile_6" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=10364672]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 103.0
+offset_right = 310.0
+offset_bottom = 203.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("68_grxou")
+
+[node name="Tile_7" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=249716003]
+layout_mode = 0
+offset_top = 208.0
+offset_right = 100.0
+offset_bottom = 308.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("69_0lb7o")
+
+[node name="Tile_8" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=2070651663]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 208.0
+offset_right = 204.0
+offset_bottom = 308.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("70_gajik")
+
+[node name="Tile_9" type="Button" parent="L1P5 Screen/Panel/Pipe_System" unique_id=1699897675]
+layout_mode = 0
+offset_left = 208.0
+offset_top = 208.0
+offset_right = 308.0
+offset_bottom = 308.0
+pivot_offset = Vector2(50, 50)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rh1xb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7hmiy")
+theme_override_styles/hover = SubResource("StyleBoxFlat_qbjcr")
+icon = ExtResource("71_782sa")
+
+[node name="Label" type="Label" parent="L1P5 Screen/Panel" unique_id=345321313]
+layout_mode = 0
+offset_left = 355.0
+offset_top = 46.0
+offset_right = 761.0
+offset_bottom = 137.0
+theme_override_fonts/font = ExtResource("24_5hbeb")
+theme_override_font_sizes/font_size = 63
+text = "COMPLETE THE CIRCUIT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="status" type="Label" parent="L1P5 Screen/Panel" unique_id=1349967100]
+visible = false
+layout_mode = 0
+offset_left = 202.0
+offset_top = 456.0
+offset_right = 963.0
+offset_bottom = 547.0
+theme_override_fonts/font = ExtResource("24_5hbeb")
+theme_override_font_sizes/font_size = 63
+text = "CIRCUIT COMPLETE. YOU RECIEVED A TOKEN."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="L1P5" type="Area2D" parent="." unique_id=1503939801 node_paths=PackedStringArray("popup_screen")]
+script = ExtResource("73_31i4h")
+popup_screen = NodePath("../L1P5 Screen")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="L1P5" unique_id=2021128690]
 position = Vector2(398.25, 714.5)
 shape = SubResource("RectangleShape2D_elmg0")
 
@@ -8127,3 +8311,7 @@ shape = SubResource("RectangleShape2D_elmg0")
 [connection signal="pressed" from="L1P4 Screen/Panel/Button" to="L1P4 Trigger" method="_on_button_pressed"]
 [connection signal="mouse_entered" from="L1P4 Trigger" to="L1P4 Trigger" method="_on_mouse_entered"]
 [connection signal="mouse_exited" from="L1P4 Trigger" to="L1P4 Trigger" method="_on_mouse_exited"]
+[connection signal="unlocked" from="L1P5 Screen" to="Collectible/item_6" method="show"]
+[connection signal="pressed" from="L1P5 Screen/Panel/Button" to="L1P5" method="_on_button_pressed"]
+[connection signal="mouse_entered" from="L1P5" to="L1P5" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="L1P5" to="L1P5" method="_on_mouse_exited"]
