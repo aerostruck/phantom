@@ -36,4 +36,4 @@ func _physics_process(delta: float) -> void:
 
 func _on_next_room_trigger_body_entered(body: Node2D) -> void:
 	if body == self:
-		get_tree().change_scene_to_file("res://room_2.tscn")
+		get_tree().change_scene_to_file("res://Misc Scenes/mission_2.tscn")
