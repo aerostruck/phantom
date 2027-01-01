@@ -75,7 +75,7 @@
 [ext_resource type="Script" uid="uid://bxvlfcjkdktox" path="res://l_1_final_screen.gd" id="73_0u5xp"]
 [ext_resource type="Script" uid="uid://b76f72j2c4s8e" path="res://l_1p_5.gd" id="73_31i4h"]
 [ext_resource type="Script" uid="uid://b7w7p47sv4vhi" path="res://l_1_final_trigger.gd" id="73_r3qs7"]
-[ext_resource type="Texture2D" uid="uid://bytultqun21ko" path="res://Assets/pixel-art-golden-key-illustration-for-retro-game-asset-free-vector.png" id="75_ln6s0"]
+[ext_resource type="Texture2D" uid="uid://c5kadn2vh40w7" path="res://Assets/pixil-layer-Layer 2 (15).png" id="75_grxou"]
 [ext_resource type="Texture2D" uid="uid://cewlhgllmokd4" path="res://Assets/Screenshot 2026-12-31 at 4.03.33 PM.png" id="77_7roni"]
 [ext_resource type="Texture2D" uid="uid://bbqx7k7i60bub" path="res://Assets/pixil-layer-Layer 2 (13) (1).png" id="77_grxou"]
 
@@ -8433,9 +8433,9 @@ theme_override_font_sizes/font_size = 71
 text = "THE FIRST GOLDEN KEY"
 
 [node name="goldenkey_1" type="Sprite2D" parent="L1Final Screen/Panel2" unique_id=1209727337]
-position = Vector2(516.99994, 331)
-scale = Vector2(0.9457143, 0.9457143)
-texture = ExtResource("75_ln6s0")
+position = Vector2(535, 316)
+scale = Vector2(1.1223139, 1.1223139)
+texture = ExtResource("75_grxou")
 
 [node name="next_room_label" type="Label" parent="L1Final Screen/Panel2" unique_id=709515956]
 layout_mode = 0

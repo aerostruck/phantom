@@ -8334,7 +8334,7 @@ offset_right = 1077.0
 offset_bottom = 454.0
 theme_override_fonts/font = ExtResource("5_2w320")
 theme_override_font_sizes/font_size = 32
-text = "Congrats on escaping the first room. You haven't failed your reputation yet. This is the second room. In order to escape you must complete all of the challenges around the room. Use those tokens to unlock the second golden key. Same procedure as the first room, but there is a slight catch. Security seems to be a bit high, so be warry as you walk. You have 10 minutes to succeed. Good luck.
+text = "Congrats on escaping the first room. You haven't failed your reputation yet. This is the second room. In order to escape you must complete all of the challenges around the room. Use those tokens to unlock the second golden key. Same procedure as the first room, but there is a slight catch. Security seems to be a bit high, so be warry as you walk. You have 5 minutes to succeed. Good luck.
 
 "
 autowrap_mode = 2
