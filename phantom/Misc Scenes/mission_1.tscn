@@ -8334,7 +8334,7 @@ offset_right = 1077.0
 offset_bottom = 454.0
 theme_override_fonts/font = ExtResource("5_j3twu")
 theme_override_font_sizes/font_size = 32
-text = "This is the first room. In order to escape you must collect at least five tokens by succesfully completing  the individual challenges, which you will then use to receive the key in the center piece that will allow you to disable to laser at the door. Some challenges come with a hint, though rooms will not contain more than three hints. You have 10 minutes to succeed. Welcome to the convention."
+text = "This is the first room. In order to escape you must collect at least five tokens by succesfully completing  the individual challenges, which you will then use to receive the key in the center piece that will allow you to disable to laser at the door. Some challenges come with a hint, though rooms will not contain more than three hints. You have 5 minutes to succeed. Welcome to the convention."
 autowrap_mode = 2
 
 [node name="next" type="Button" parent="." unique_id=559776914]
