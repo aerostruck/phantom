@@ -2,18 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://c7v0e8cnqw2m5" path="res://Assets/444A50_800x.webp" id="1_qhu2j"]
 [ext_resource type="Texture2D" uid="uid://dkwsvbsu2yb3r" path="res://Assets/images.png" id="2_cs2tn"]
-[ext_resource type="Texture2D" uid="uid://b331l2bnefiv1" path="res://Assets/maxresdefault.jpg" id="2_lbl28"]
-[ext_resource type="Texture2D" uid="uid://chxfccms757b" path="res://Assets/pixil-layer-Background (38).png" id="3_3ujfn"]
+[ext_resource type="Texture2D" uid="uid://b331l2bnefiv1" path="res://Assets/Room_2/maxresdefault.jpg" id="2_lbl28"]
+[ext_resource type="Texture2D" uid="uid://chxfccms757b" path="res://Assets/Room_2/pixil-layer-Background (38).png" id="3_3ujfn"]
 [ext_resource type="Texture2D" uid="uid://d177l6x6mrv8d" path="res://Assets/Keys/e8eef5.png" id="3_hvucc"]
 [ext_resource type="Script" uid="uid://cyxqk25afynsm" path="res://player.gd" id="4_2vr3f"]
-[ext_resource type="Texture2D" uid="uid://drgin8aidhf60" path="res://Assets/pixil-layer-Background Copy Copy (1).png" id="4_tdtv1"]
+[ext_resource type="Texture2D" uid="uid://drgin8aidhf60" path="res://Assets/Room_2/pixil-layer-Background Copy Copy (1).png" id="4_tdtv1"]
 [ext_resource type="Texture2D" uid="uid://blmmvsvh1tyik" path="res://Assets/pixil-layer-Layer 1 (10).png" id="5_tb4pr"]
-[ext_resource type="Texture2D" uid="uid://di5mf7vhd2uc0" path="res://Assets/pixil-layer-Background Copy Copy (2).png" id="5_vwuv8"]
-[ext_resource type="Texture2D" uid="uid://cayhh37boeh4x" path="res://Assets/pixil-layer-Background Copy.png" id="6_08dkn"]
+[ext_resource type="Texture2D" uid="uid://di5mf7vhd2uc0" path="res://Assets/Room_2/pixil-layer-Background Copy Copy (2).png" id="5_vwuv8"]
+[ext_resource type="Texture2D" uid="uid://cayhh37boeh4x" path="res://Assets/Room_2/pixil-layer-Background Copy.png" id="6_08dkn"]
 [ext_resource type="Texture2D" uid="uid://dw63w4dxhwku" path="res://Assets/pixil-layer-Layer 1 (11).png" id="6_vr6gp"]
 [ext_resource type="Texture2D" uid="uid://dsb31tmpj47x" path="res://Assets/pixil-layer-Layer 2 (10).png" id="7_h7s4q"]
 [ext_resource type="Texture2D" uid="uid://bteat7316xv45" path="res://Assets/pixil-layer-Layer 2 (9).png" id="8_6mwlc"]
-[ext_resource type="Texture2D" uid="uid://dpcl01dq17k1b" path="res://Assets/image (5).png" id="9_vwuv8"]
+[ext_resource type="Texture2D" uid="uid://dpcl01dq17k1b" path="res://Assets/Room_2/image (5).png" id="9_vwuv8"]
 [ext_resource type="FontFile" uid="uid://2v2wepykf1yh" path="res://Fonts/Orbitron/static/Orbitron-ExtraBold.ttf" id="9_ydv0w"]
 [ext_resource type="Script" uid="uid://36wkcrimgtcs" path="res://leveltimer.gd" id="10_bc0qe"]
 [ext_resource type="Script" uid="uid://ic7psswsiew5" path="res://l_2p_1_screen.gd" id="11_ol5p6"]
@@ -25,28 +25,33 @@
 [ext_resource type="Texture2D" uid="uid://chppl4d4xcl52" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 3.png" id="15_6dtxw"]
 [ext_resource type="Script" uid="uid://bdid2ajnylheo" path="res://l_2p_2_screen.gd" id="15_6216m"]
 [ext_resource type="Texture2D" uid="uid://csucvjhbixgfp" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 4.png" id="16_a77mi"]
-[ext_resource type="Texture2D" uid="uid://b26rx3knpkywx" path="res://Assets/pixil-layer-Background (31).png" id="16_lbl28"]
+[ext_resource type="Texture2D" uid="uid://b26rx3knpkywx" path="res://Assets/Room_2/pixil-layer-Background (31).png" id="16_lbl28"]
 [ext_resource type="Texture2D" uid="uid://ccwjixfgpcj0c" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 5.png" id="17_bn8kc"]
-[ext_resource type="Texture2D" uid="uid://n4hncd783stm" path="res://Assets/pixil-layer-Background (32).png" id="17_gqsxl"]
-[ext_resource type="Texture2D" uid="uid://ggotfk3kkt8b" path="res://Assets/pixil-layer-Background (30).png" id="18_u4cue"]
+[ext_resource type="Texture2D" uid="uid://n4hncd783stm" path="res://Assets/Room_2/pixil-layer-Background (32).png" id="17_gqsxl"]
+[ext_resource type="Texture2D" uid="uid://ggotfk3kkt8b" path="res://Assets/Room_2/pixil-layer-Background (30).png" id="18_u4cue"]
 [ext_resource type="Texture2D" uid="uid://1rc8e3wwqqpa" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 6.png" id="18_vs4dr"]
 [ext_resource type="Texture2D" uid="uid://c14unseygqfw1" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 7.png" id="19_4q8sp"]
-[ext_resource type="Texture2D" uid="uid://dw0n4a3liy6e4" path="res://Assets/pixil-layer-Background (29).png" id="19_vvilg"]
-[ext_resource type="Texture2D" uid="uid://mle21spvoanu" path="res://Assets/pixil-layer-Background (28).png" id="20_3ujfn"]
+[ext_resource type="Texture2D" uid="uid://dw0n4a3liy6e4" path="res://Assets/Room_2/pixil-layer-Background (29).png" id="19_vvilg"]
+[ext_resource type="Texture2D" uid="uid://mle21spvoanu" path="res://Assets/Room_2/pixil-layer-Background (28).png" id="20_3ujfn"]
 [ext_resource type="Texture2D" uid="uid://bvubn4ifqhnpj" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 8.png" id="20_bvi1p"]
-[ext_resource type="Texture2D" uid="uid://ck0y2i44prf00" path="res://Assets/pixil-layer-Background (33).png" id="21_tdtv1"]
+[ext_resource type="Texture2D" uid="uid://ck0y2i44prf00" path="res://Assets/Room_2/pixil-layer-Background (33).png" id="21_tdtv1"]
 [ext_resource type="Texture2D" uid="uid://cjgkc43ql8db3" path="res://Assets/Keys/pixil-layer-Background (7).png" id="21_y1x1m"]
 [ext_resource type="Texture2D" uid="uid://bmrvluomubeqa" path="res://Assets/Keys/pixil-layer-Background (8).png" id="22_cq6q5"]
-[ext_resource type="Texture2D" uid="uid://2fvvyh8lcaql" path="res://Assets/pixil-layer-Background (34).png" id="22_vwuv8"]
+[ext_resource type="Texture2D" uid="uid://2fvvyh8lcaql" path="res://Assets/Room_2/pixil-layer-Background (34).png" id="22_vwuv8"]
 [ext_resource type="Texture2D" uid="uid://8p1qiymvsn1j" path="res://Assets/Keys/pixil-layer-Background (9).png" id="23_4uojd"]
-[ext_resource type="Texture2D" uid="uid://cd4el5nolkbr2" path="res://Assets/pixil-layer-Background (35).png" id="23_08dkn"]
+[ext_resource type="Texture2D" uid="uid://cd4el5nolkbr2" path="res://Assets/Room_2/pixil-layer-Background (35).png" id="23_08dkn"]
 [ext_resource type="FontFile" uid="uid://crggu6eb76i67" path="res://Fonts/VT323-Regular.ttf" id="24_bncjv"]
-[ext_resource type="Texture2D" uid="uid://dmomuut2p2xeh" path="res://Assets/pixil-layer-Background (36).png" id="24_cf22k"]
+[ext_resource type="Texture2D" uid="uid://dmomuut2p2xeh" path="res://Assets/Room_2/pixil-layer-Background (36).png" id="24_cf22k"]
 [ext_resource type="FontFile" uid="uid://d30us47r5vr8q" path="res://Fonts/Teko/Teko-VariableFont_wght.ttf" id="25_03c5i"]
 [ext_resource type="Texture2D" uid="uid://byhbm4xkebduq" path="res://Assets/rolled-old-paper-pixel-art-style_505135-83.png" id="27_cui6r"]
 [ext_resource type="Texture2D" uid="uid://gxli82n5w7mn" path="res://Assets/plant-in-the-pot-with-pixel-art-style-vector.png" id="33_08dkn"]
 [ext_resource type="Script" uid="uid://cu35b6q6nq6s7" path="res://l_2p_3_trigger.gd" id="33_cf22k"]
 [ext_resource type="Script" uid="uid://q6ko03ll1vyl" path="res://l_2p_3_screen.gd" id="33_m8sas"]
+[ext_resource type="Script" uid="uid://mlosj0jsfwa7" path="res://l_2p_4_trigger.gd" id="48_algyo"]
+[ext_resource type="Texture2D" uid="uid://mc6j4q3klprv" path="res://Assets/pixil-layer-Background (37).png" id="49_ixoof"]
+[ext_resource type="Texture2D" uid="uid://b6oibrcefoc3n" path="res://pixil-layer-Layer 1 (13) (1).png" id="50_42pht"]
+[ext_resource type="Texture2D" uid="uid://bfwxvel63cocw" path="res://Assets/Room_2/pixil-layer-Layer 1 (12).png" id="51_algyo"]
+[ext_resource type="Texture2D" uid="uid://dcvpmrtappqbi" path="res://Assets/Room_2/pixil-layer-Layer 2 (16).png" id="53_g1i8f"]
 [ext_resource type="FontFile" uid="uid://cbwon5vgw6g2x" path="res://Fonts/Teko/static/Teko-Medium.ttf" id="74_nk8wb"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
@@ -11031,6 +11036,21 @@ bg_color = Color(0.72156864, 0.23137255, 0.23137255, 1)
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_rybfj"]
 light_mode = 2
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ixoof"]
+size = Vector2(43, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_42pht"]
+size = Vector2(46.5, 64)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_ixoof"]
+light_mode = 2
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_g1i8f"]
+light_mode = 2
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_algyo"]
+light_mode = 2
+
 [node name="Level1" type="Node2D" unique_id=1737200685]
 
 [node name="SolidBlack_svg" type="Sprite2D" parent="." unique_id=314551952]
@@ -11766,10 +11786,10 @@ text = "Start"
 
 [node name="Scroll_2" type="Button" parent="." unique_id=596078677]
 material = SubResource("CanvasItemMaterial_4sbp3")
-offset_left = 1930.0
-offset_top = 445.0
-offset_right = 2678.0
-offset_bottom = 1193.0
+offset_left = 1885.0
+offset_top = 491.0
+offset_right = 2633.0
+offset_bottom = 1239.0
 scale = Vector2(0.13368578, 0.13368578)
 theme_override_styles/normal = SubResource("StyleBoxFlat_ol5p6")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_4vpdd")
@@ -11777,7 +11797,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_fjtwj")
 icon = ExtResource("27_cui6r")
 
 [node name="L2P2 Trigger" type="Area2D" parent="." unique_id=299526868 node_paths=PackedStringArray("popup_screen")]
-position = Vector2(1830, -43)
+position = Vector2(1785, 3)
 script = ExtResource("15_4vpdd")
 popup_screen = NodePath("../L2P2 Screen")
 
@@ -11785,8 +11805,12 @@ popup_screen = NodePath("../L2P2 Screen")
 position = Vector2(149.625, 538)
 shape = SubResource("RectangleShape2D_u66ux")
 
-[node name="L2P3 Screen" type="CanvasLayer" parent="." unique_id=1469806500]
+[node name="L2P3 Screen" type="CanvasLayer" parent="." unique_id=1469806500 node_paths=PackedStringArray("keypad", "keys", "status")]
+visible = false
 script = ExtResource("33_m8sas")
+keypad = NodePath("Panel/GridContainer")
+keys = [NodePath("Panel/GridContainer/0"), NodePath("Panel/GridContainer/1"), NodePath("Panel/GridContainer/2"), NodePath("Panel/GridContainer/3"), NodePath("Panel/GridContainer/4"), NodePath("Panel/GridContainer/5"), NodePath("Panel/GridContainer/6"), NodePath("Panel/GridContainer/7"), NodePath("Panel/GridContainer/8"), NodePath("Panel/GridContainer/9"), NodePath("Panel/GridContainer/CLR"), NodePath("Panel/GridContainer/OK")]
+status = NodePath("Panel/enter")
 
 [node name="Panel" type="Panel" parent="L2P3 Screen" unique_id=1432632945]
 offset_left = 34.0
@@ -11873,18 +11897,20 @@ offset_bottom = 169.0
 theme_override_fonts/font = ExtResource("25_03c5i")
 theme_override_font_sizes/font_size = 25
 text = "FIRST DIGIT:
-TAKE THE NUMBER OF COLORS IN THE RAINBOW, ADD THE NUMBER OF SIDS ON A PENTAGON AND DIVIDE BY TWO. (6)"
+TAKE THE NUMBER OF COLORS IN THE RAINBOW, ADD THE NUMBER OF SIDS ON A PENTAGON AND DIVIDE BY TWO."
 autowrap_mode = 2
 
 [node name="enter" type="Label" parent="L2P3 Screen/Panel" unique_id=2019032771]
 layout_mode = 0
 offset_left = 121.0
-offset_top = 45.0
+offset_top = 26.0
 offset_right = 383.0
-offset_bottom = 138.0
+offset_bottom = 119.0
 theme_override_fonts/font = ExtResource("24_bncjv")
 theme_override_font_sizes/font_size = 45
 text = "__ __ __ __ __"
+horizontal_alignment = 1
+vertical_alignment = 1
 autowrap_mode = 2
 
 [node name="Label2" type="Label" parent="L2P3 Screen/Panel" unique_id=694935260]
@@ -11896,7 +11922,7 @@ offset_bottom = 252.0
 theme_override_fonts/font = ExtResource("25_03c5i")
 theme_override_font_sizes/font_size = 25
 text = "SECOND DIGIT:
-TAKE THE NUMBER OF LEGS ON A  DODECAGON AND SUBTRACT THREE. (9)"
+TAKE THE NUMBER OF LEGS ON A  DODECAGON AND SUBTRACT THREE. "
 autowrap_mode = 2
 
 [node name="Label3" type="Label" parent="L2P3 Screen/Panel" unique_id=13619307]
@@ -11908,7 +11934,7 @@ offset_bottom = 335.0
 theme_override_fonts/font = ExtResource("25_03c5i")
 theme_override_font_sizes/font_size = 25
 text = "THIRD DIGIT:
-THE ONLY EVEN PRIME NUMBER, ALSO KNOWN AS THE NUMBER OF MOONS ON MARS. (2)."
+THE ONLY EVEN PRIME NUMBER, ALSO KNOWN AS THE NUMBER OF MOONS ON MARS. "
 autowrap_mode = 2
 
 [node name="Label4" type="Label" parent="L2P3 Screen/Panel" unique_id=1474831142]
@@ -11920,7 +11946,7 @@ offset_bottom = 418.0
 theme_override_fonts/font = ExtResource("25_03c5i")
 theme_override_font_sizes/font_size = 25
 text = "FOURTH DIGIT:
-TAKE THE NUMBER OF SIDES ON AN OCTAGON AND MULTIPLY BY 3 AND DIVIDE BY 6. (4)"
+TAKE THE NUMBER OF SIDES ON AN OCTAGON AND MULTIPLY BY 3 AND DIVIDE BY 6. "
 autowrap_mode = 2
 
 [node name="Label5" type="Label" parent="L2P3 Screen/Panel" unique_id=1982282942]
@@ -11932,24 +11958,25 @@ offset_bottom = 502.0
 theme_override_fonts/font = ExtResource("25_03c5i")
 theme_override_font_sizes/font_size = 25
 text = "FIFTH DIGIT:
-THE NUMBER OF POTTED PLANTS IN THE ROOM. (3)"
+THE NUMBER OF POTTED PLANTS IN THE ROOM. "
 autowrap_mode = 2
 
 [node name="Scroll_3" type="Button" parent="." unique_id=1893368626]
 material = SubResource("CanvasItemMaterial_4sbp3")
-offset_left = 1050.0
-offset_top = 933.0
-offset_right = 1798.0
-offset_bottom = 1681.0
+offset_left = 1111.0
+offset_top = 911.0
+offset_right = 1859.0
+offset_bottom = 1659.0
 scale = Vector2(0.13368578, 0.13368578)
 theme_override_styles/normal = SubResource("StyleBoxFlat_ol5p6")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_4vpdd")
 theme_override_styles/hover = SubResource("StyleBoxFlat_fjtwj")
 icon = ExtResource("27_cui6r")
 
-[node name="L2P3 Trigger" type="Area2D" parent="." unique_id=1371183191]
-position = Vector2(950, 445)
+[node name="L2P3 Trigger" type="Area2D" parent="." unique_id=1371183191 node_paths=PackedStringArray("popup_screen")]
+position = Vector2(1011, 423)
 script = ExtResource("33_cf22k")
+popup_screen = NodePath("../L2P3 Screen")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="L2P3 Trigger" unique_id=535118066]
 position = Vector2(149.625, 538)
@@ -11964,18 +11991,6 @@ offset_top = 47.0
 offset_right = 1141.0
 offset_bottom = 621.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_l7adx")
-
-[node name="Label" type="Label" parent="L2P4 Screen/Panel" unique_id=519492891]
-visible = false
-layout_mode = 1
-anchors_preset = -1
-offset_left = 389.0
-offset_top = 68.0
-offset_right = 728.0
-offset_bottom = 206.0
-theme_override_fonts/font = ExtResource("9_ydv0w")
-theme_override_font_sizes/font_size = 109
-text = "TEST"
 
 [node name="Button" type="Button" parent="L2P4 Screen/Panel" unique_id=1996911507]
 layout_mode = 1
@@ -12003,6 +12018,7 @@ icon = ExtResource("27_cui6r")
 
 [node name="L2P4 Trigger" type="Area2D" parent="." unique_id=939371656]
 position = Vector2(1150, -386)
+script = ExtResource("48_algyo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="L2P4 Trigger" unique_id=1722982726]
 position = Vector2(149.625, 538)
@@ -12097,10 +12113,10 @@ text = "X"
 
 [node name="Scroll_6" type="Button" parent="." unique_id=1914540674]
 material = SubResource("CanvasItemMaterial_4sbp3")
-offset_left = 1710.0
-offset_top = 1148.0
-offset_right = 2458.0
-offset_bottom = 1896.0
+offset_left = 1828.0
+offset_top = 1079.0
+offset_right = 2576.0
+offset_bottom = 1827.0
 scale = Vector2(0.13368578, 0.13368578)
 theme_override_styles/normal = SubResource("StyleBoxFlat_ol5p6")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_4vpdd")
@@ -12108,29 +12124,138 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_fjtwj")
 icon = ExtResource("27_cui6r")
 
 [node name="L2P6 Trigger" type="Area2D" parent="." unique_id=720637785]
-position = Vector2(1610, 660)
+position = Vector2(1728, 591)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="L2P6 Trigger" unique_id=598753780]
 position = Vector2(149.625, 538)
 shape = SubResource("RectangleShape2D_u66ux")
 
-[node name="PlantInThePotWithPixelArtStyleVector" type="Sprite2D" parent="." unique_id=1614286726]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1638308592]
+
+[node name="PlantInThePotWithPixelArtStyleVector3" type="Sprite2D" parent="StaticBody2D" unique_id=1224680051]
+material = SubResource("CanvasItemMaterial_rybfj")
+position = Vector2(1161.0001, 1148)
+scale = Vector2(0.12716836, 0.12716836)
+texture = ExtResource("33_08dkn")
+
+[node name="PlantInThePotWithPixelArtStyleVector" type="Sprite2D" parent="StaticBody2D" unique_id=1614286726]
 material = SubResource("CanvasItemMaterial_rybfj")
 position = Vector2(123.00001, 818.00006)
 scale = Vector2(0.12716836, 0.12716836)
 texture = ExtResource("33_08dkn")
 
-[node name="PlantInThePotWithPixelArtStyleVector2" type="Sprite2D" parent="." unique_id=228418551]
+[node name="PlantInThePotWithPixelArtStyleVector2" type="Sprite2D" parent="StaticBody2D" unique_id=228418551]
 material = SubResource("CanvasItemMaterial_rybfj")
 position = Vector2(1291, 523.00006)
 scale = Vector2(0.12716836, 0.12716836)
 texture = ExtResource("33_08dkn")
 
-[node name="PlantInThePotWithPixelArtStyleVector3" type="Sprite2D" parent="." unique_id=1224680051]
-material = SubResource("CanvasItemMaterial_rybfj")
-position = Vector2(1161.0001, 1148)
-scale = Vector2(0.12716836, 0.12716836)
-texture = ExtResource("33_08dkn")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=832852802]
+position = Vector2(124.5, 822)
+shape = SubResource("RectangleShape2D_ixoof")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=2129641543]
+position = Vector2(1292.75, 525)
+shape = SubResource("RectangleShape2D_42pht")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1229561698]
+position = Vector2(1161, 1150)
+shape = SubResource("RectangleShape2D_42pht")
+
+[node name="L2 Final Screen" type="CanvasLayer" parent="." unique_id=1352969490]
+visible = false
+
+[node name="Panel" type="Panel" parent="L2 Final Screen" unique_id=1610224443]
+offset_left = 34.0
+offset_top = 47.0
+offset_right = 1141.0
+offset_bottom = 621.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_l7adx")
+
+[node name="Label" type="Label" parent="L2 Final Screen/Panel" unique_id=1486488583]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+offset_left = 389.0
+offset_top = 68.0
+offset_right = 728.0
+offset_bottom = 206.0
+theme_override_fonts/font = ExtResource("9_ydv0w")
+theme_override_font_sizes/font_size = 109
+text = "TEST"
+
+[node name="Button" type="Button" parent="L2 Final Screen/Panel" unique_id=27413731]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 1050.0
+offset_top = 18.0
+offset_right = 1090.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0.5073463, 0.050612703, 0.15189838, 1)
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_vdo4q")
+text = "X"
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=950778668]
+
+[node name="PixilLayerBackground(37)" type="Sprite2D" parent="StaticBody2D2" unique_id=563934877]
+material = SubResource("CanvasItemMaterial_ixoof")
+position = Vector2(1646.0001, 785.00006)
+scale = Vector2(0.46944445, 0.46944445)
+texture = ExtResource("49_ixoof")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1701742193]
+position = Vector2(1660, 822)
+polygon = PackedVector2Array(-14, 60, -50, 43, -50, -47, -67, -58, -66, -70, -49, -79, -49, -77, -51, -77, -51, -74, -53, -74, -53, -69, -51, -68, -45, -66, 12, -66, 20, -67, 18, -76, 18, -81, 23, -79, 35, -71, 38, -70, 38, -55, 21, -44, 21, 42, -14, 59)
+
+[node name="Scroll_7" type="Button" parent="." unique_id=2084284876]
+material = SubResource("CanvasItemMaterial_4sbp3")
+offset_left = 1575.0
+offset_top = 637.0
+offset_right = 2323.0
+offset_bottom = 1385.0
+scale = Vector2(0.18579414, 0.18579414)
+theme_override_styles/normal = SubResource("StyleBoxFlat_ol5p6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4vpdd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fjtwj")
+icon = ExtResource("50_42pht")
+
+[node name="PixilLayerLayer1(12)" type="Sprite2D" parent="." unique_id=1380693606]
+material = SubResource("CanvasItemMaterial_g1i8f")
+position = Vector2(1643, 711)
+rotation = 0.5235988
+scale = Vector2(0.12290743, 0.12290743)
+texture = ExtResource("51_algyo")
+
+[node name="L2 Final Trigger" type="Area2D" parent="." unique_id=1287567101]
+position = Vector2(1513, 142.99998)
+scale = Vector2(0.6412576, 0.6412576)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="L2 Final Trigger" unique_id=2020857815]
+visible = false
+position = Vector2(213.6427, 888.87836)
+polygon = PackedVector2Array(-55, 67, -55, 71, 33, 71, 33, 68, 44, 68, 44, 64, 48, 64, 48, 53, 45, 53, 45, 50, 41, 50, 41, -57, 38, -57, 38, -67, 34, -67, 34, -71, 31, -71, 31, -74, 27, -74, 27, -78, 23, -78, 23, -82, 17, -82, 17, -85, 6, -85, 6, -89, -27, -89, -27, -85, -37, -85, -37, -82, -44, -82, -44, -78, -48, -78, -48, -75, -51, -75, -51, -71, -55, -71, -55, -68, -59, -68, -59, -57, -62, -57, -62, 49, -66, 49, -66, 53, -69, 53, -69, 64, -66, 64, -66, 67, -56, 67)
+
+[node name="PixilLayerLayer2(16)" type="Sprite2D" parent="." unique_id=1199709452]
+material = SubResource("CanvasItemMaterial_algyo")
+position = Vector2(1693.6244, 843.1483)
+rotation = -0.2617994
+scale = Vector2(1, 1.5319285)
+texture = ExtResource("53_g1i8f")
+
+[node name="PixilLayerLayer2(16)2" type="Sprite2D" parent="." unique_id=144226513]
+material = SubResource("CanvasItemMaterial_algyo")
+position = Vector2(1781.7775, 853.0273)
+rotation = 0.2617994
+scale = Vector2(1, 1.6175517)
+texture = ExtResource("53_g1i8f")
+
+[node name="PixilLayerLayer2(16)3" type="Sprite2D" parent="." unique_id=1561523293]
+material = SubResource("CanvasItemMaterial_algyo")
+position = Vector2(1550.7355, 898.26447)
+rotation = 0.7853982
+scale = Vector2(1, 2.1004374)
+texture = ExtResource("53_g1i8f")
 
 [connection signal="unlocked" from="L2P1 Screen" to="Collectible/item_1" method="show"]
 [connection signal="pressed" from="L2P1 Screen/Panel/Button" to="L2P1 Trigger" method="_on_button_pressed"]
@@ -12140,9 +12265,13 @@ texture = ExtResource("33_08dkn")
 [connection signal="pressed" from="L2P2 Screen/Panel/Button" to="L2P2 Trigger" method="_on_button_pressed"]
 [connection signal="pressed" from="Scroll_2" to="L2P2 Trigger" method="_on_scroll_2_pressed"]
 [connection signal="mouse_entered" from="L2P2 Trigger" to="L2P2 Trigger" method="_on_mouse_entered"]
+[connection signal="unlocked" from="L2P3 Screen" to="Collectible/item_3" method="show"]
 [connection signal="pressed" from="L2P3 Screen/Panel/Button" to="L2P3 Trigger" method="_on_button_pressed"]
 [connection signal="pressed" from="Scroll_3" to="L2P3 Trigger" method="_on_scroll_3_pressed"]
 [connection signal="mouse_entered" from="L2P3 Trigger" to="L2P3 Trigger" method="_on_mouse_entered"]
+[connection signal="pressed" from="L2P4 Screen/Panel/Button" to="L2P4 Trigger" method="_on_button_pressed"]
+[connection signal="pressed" from="Scroll_4" to="L2P4 Trigger" method="_on_scroll_4_pressed"]
 [connection signal="mouse_entered" from="L2P4 Trigger" to="L2P4 Trigger" method="_on_mouse_entered"]
 [connection signal="mouse_entered" from="L2P5 Trigger" to="L2P5 Trigger" method="_on_mouse_entered"]
 [connection signal="mouse_entered" from="L2P6 Trigger" to="L2P6 Trigger" method="_on_mouse_entered"]
+[connection signal="mouse_entered" from="L2 Final Trigger" to="L2 Final Trigger" method="_on_mouse_entered"]

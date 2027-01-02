@@ -1,17 +1,17 @@
 [gd_scene format=4 uid="uid://duhrn3x675eci"]
 
 [ext_resource type="Texture2D" uid="uid://c7v0e8cnqw2m5" path="res://Assets/444A50_800x.webp" id="2_is5ow"]
-[ext_resource type="Texture2D" uid="uid://b331l2bnefiv1" path="res://Assets/maxresdefault.jpg" id="2_rh1xb"]
-[ext_resource type="Texture2D" uid="uid://chxfccms757b" path="res://Assets/pixil-layer-Background (38).png" id="3_5rirt"]
+[ext_resource type="Texture2D" uid="uid://b331l2bnefiv1" path="res://Assets/Room_2/maxresdefault.jpg" id="2_rh1xb"]
+[ext_resource type="Texture2D" uid="uid://chxfccms757b" path="res://Assets/Room_2/pixil-layer-Background (38).png" id="3_5rirt"]
 [ext_resource type="Texture2D" uid="uid://dkwsvbsu2yb3r" path="res://Assets/images.png" id="3_is5ow"]
-[ext_resource type="Texture2D" uid="uid://drgin8aidhf60" path="res://Assets/pixil-layer-Background Copy Copy (1).png" id="4_siss3"]
+[ext_resource type="Texture2D" uid="uid://drgin8aidhf60" path="res://Assets/Room_2/pixil-layer-Background Copy Copy (1).png" id="4_siss3"]
 [ext_resource type="Script" uid="uid://cyxqk25afynsm" path="res://player.gd" id="4_yutty"]
-[ext_resource type="Texture2D" uid="uid://di5mf7vhd2uc0" path="res://Assets/pixil-layer-Background Copy Copy (2).png" id="5_7hmiy"]
+[ext_resource type="Texture2D" uid="uid://di5mf7vhd2uc0" path="res://Assets/Room_2/pixil-layer-Background Copy Copy (2).png" id="5_7hmiy"]
 [ext_resource type="Texture2D" uid="uid://dw63w4dxhwku" path="res://Assets/pixil-layer-Layer 1 (11).png" id="5_gg573"]
 [ext_resource type="Texture2D" uid="uid://d177l6x6mrv8d" path="res://Assets/Keys/e8eef5.png" id="5_yutty"]
 [ext_resource type="Texture2D" uid="uid://blmmvsvh1tyik" path="res://Assets/pixil-layer-Layer 1 (10).png" id="6_2nb8s"]
 [ext_resource type="FontFile" uid="uid://2v2wepykf1yh" path="res://Fonts/Orbitron/static/Orbitron-ExtraBold.ttf" id="6_hrfef"]
-[ext_resource type="Texture2D" uid="uid://cayhh37boeh4x" path="res://Assets/pixil-layer-Background Copy.png" id="6_qbjcr"]
+[ext_resource type="Texture2D" uid="uid://cayhh37boeh4x" path="res://Assets/Room_2/pixil-layer-Background Copy.png" id="6_qbjcr"]
 [ext_resource type="Script" uid="uid://cj6levx63tucd" path="res://l_1p_1_trigger.gd" id="7_gg573"]
 [ext_resource type="Script" uid="uid://b0lvter2lobua" path="res://l_1p_1_screen.gd" id="7_r68c7"]
 [ext_resource type="Texture2D" uid="uid://cgiwi5ihiv55b" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d.png" id="8_brh18"]
@@ -64,25 +64,26 @@
 [ext_resource type="Texture2D" uid="uid://b3fn5bc2iyc17" path="res://Assets/Keys/B.png" id="54_782sa"]
 [ext_resource type="Texture2D" uid="uid://d53uflohlnxp" path="res://Assets/Keys/N.png" id="55_31i4h"]
 [ext_resource type="Texture2D" uid="uid://ytcwiwq5npu1" path="res://Assets/Keys/M.png" id="56_rh1xb"]
-[ext_resource type="Texture2D" uid="uid://m0pqvyhgjfja" path="res://Assets/black-brain-symbol-icon-on-white-background-for-concepts-of-intelligence-and-mind-free-vector.png" id="59_nrnpa"]
+[ext_resource type="Texture2D" uid="uid://m0pqvyhgjfja" path="res://Assets/Room_1/black-brain-symbol-icon-on-white-background-for-concepts-of-intelligence-and-mind-free-vector.png" id="59_nrnpa"]
 [ext_resource type="Script" uid="uid://iedcykven20s" path="res://l_1p_4_screen.gd" id="60_bo68e"]
 [ext_resource type="Script" uid="uid://bl67aq4fa6mov" path="res://l_1p_4_trigger.gd" id="60_gl1dy"]
-[ext_resource type="Texture2D" uid="uid://eorbfiejl6tq" path="res://Assets/pngtree-green-check-mark-icon-design-template-vector-png-image_3136287.png" id="61_81lb2"]
+[ext_resource type="Texture2D" uid="uid://eorbfiejl6tq" path="res://Assets/Room_1/pngtree-green-check-mark-icon-design-template-vector-png-image_3136287.png" id="61_81lb2"]
 [ext_resource type="Script" uid="uid://bcc51g74c1hm2" path="res://l_1p_5_screen.gd" id="63_r3qs7"]
-[ext_resource type="Texture2D" uid="uid://jku5knbrq0c" path="res://Assets/pixil-layer-Layer 2 (11).png" id="64_ph1nj"]
-[ext_resource type="Texture2D" uid="uid://dljb7jyexfjl2" path="res://Assets/pixil-layer-Background (24).png" id="65_0u5xp"]
-[ext_resource type="Texture2D" uid="uid://ox4w8wvdmlfo" path="res://Assets/pixil-layer-Background (18).png" id="66_ln6s0"]
-[ext_resource type="Texture2D" uid="uid://dxp80k3k68lt0" path="res://Assets/pixil-layer-Background (21).png" id="67_7roni"]
-[ext_resource type="Texture2D" uid="uid://cewx6m3n4d8br" path="res://Assets/pixil-layer-Background (25).png" id="68_grxou"]
-[ext_resource type="Texture2D" uid="uid://dugc7uk4w43fy" path="res://Assets/pixil-layer-Background (20).png" id="69_0lb7o"]
-[ext_resource type="Texture2D" uid="uid://cigooadgh25ci" path="res://Assets/pixil-layer-Background (22).png" id="70_gajik"]
-[ext_resource type="Texture2D" uid="uid://cb0a7eqsugnr" path="res://Assets/pixil-layer-Layer 2 (12).png" id="71_782sa"]
+[ext_resource type="Texture2D" uid="uid://jku5knbrq0c" path="res://Assets/Room_1/pixil-layer-Layer 2 (11).png" id="64_ph1nj"]
+[ext_resource type="Texture2D" uid="uid://dljb7jyexfjl2" path="res://Assets/Room_1/pixil-layer-Background (24).png" id="65_0u5xp"]
+[ext_resource type="Texture2D" uid="uid://ox4w8wvdmlfo" path="res://Assets/Room_1/pixil-layer-Background (18).png" id="66_ln6s0"]
+[ext_resource type="Texture2D" uid="uid://dxp80k3k68lt0" path="res://Assets/Room_1/pixil-layer-Background (21).png" id="67_7roni"]
+[ext_resource type="Texture2D" uid="uid://cewx6m3n4d8br" path="res://Assets/Room_1/pixil-layer-Background (25).png" id="68_grxou"]
+[ext_resource type="Texture2D" uid="uid://dugc7uk4w43fy" path="res://Assets/Room_1/pixil-layer-Background (20).png" id="69_0lb7o"]
+[ext_resource type="Texture2D" uid="uid://cigooadgh25ci" path="res://Assets/Room_1/pixil-layer-Background (22).png" id="70_gajik"]
+[ext_resource type="Texture2D" uid="uid://cb0a7eqsugnr" path="res://Assets/Room_1/pixil-layer-Layer 2 (12).png" id="71_782sa"]
 [ext_resource type="Script" uid="uid://bxvlfcjkdktox" path="res://l_1_final_screen.gd" id="73_0u5xp"]
 [ext_resource type="Script" uid="uid://b76f72j2c4s8e" path="res://l_1p_5.gd" id="73_31i4h"]
 [ext_resource type="Script" uid="uid://b7w7p47sv4vhi" path="res://l_1_final_trigger.gd" id="73_r3qs7"]
-[ext_resource type="Texture2D" uid="uid://c5kadn2vh40w7" path="res://Assets/pixil-layer-Layer 2 (15).png" id="75_grxou"]
+[ext_resource type="Texture2D" uid="uid://c5kadn2vh40w7" path="res://Assets/Room_1/pixil-layer-Layer 2 (15).png" id="75_grxou"]
 [ext_resource type="Texture2D" uid="uid://cewlhgllmokd4" path="res://Assets/Screenshot 2026-12-31 at 4.03.33 PM.png" id="77_7roni"]
-[ext_resource type="Texture2D" uid="uid://bbqx7k7i60bub" path="res://Assets/pixil-layer-Layer 2 (13) (1).png" id="77_grxou"]
+[ext_resource type="Texture2D" uid="uid://bbqx7k7i60bub" path="res://Assets/Room_1/pixil-layer-Layer 2 (13) (1).png" id="77_grxou"]
+[ext_resource type="Texture2D" uid="uid://mc6j4q3klprv" path="res://Assets/pixil-layer-Background (37).png" id="81_5rirt"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
 light_mode = 2
@@ -10914,8 +10915,8 @@ size = Vector2(55.5, 73)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ln6s0"]
 bg_color = Color(0.72156864, 0.23137255, 0.23137255, 1)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_ph1nj"]
-radius = 114.982605
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_5rirt"]
+light_mode = 2
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_grxou"]
 size = Vector2(96, 69)
@@ -12222,7 +12223,9 @@ offset_right = 745.0
 offset_bottom = 222.0
 theme_override_fonts/font = ExtResource("24_5hbeb")
 theme_override_font_sizes/font_size = 71
-text = "THE FIRST GOLDEN KEY"
+text = "A GOLDEN KEY"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="goldenkey_1" type="Sprite2D" parent="L1Final Screen/Panel2" unique_id=1209727337]
 position = Vector2(535, 316)
@@ -12239,25 +12242,33 @@ theme_override_fonts/font = ExtResource("24_5hbeb")
 theme_override_font_sizes/font_size = 49
 text = "YOU'VE ESCAPED THE FIRST ROOM. PROCEED TO THE NEXT"
 
-[node name="L1Final Trigger" type="Area2D" parent="." unique_id=80117106 node_paths=PackedStringArray("popup_screen")]
-script = ExtResource("73_r3qs7")
-popup_screen = NodePath("../L1Final Screen")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="L1Final Trigger" unique_id=675904734]
-position = Vector2(707, 458)
-shape = SubResource("CircleShape2D_ph1nj")
+[node name="PixilLayerBackground(37)" type="Sprite2D" parent="." unique_id=1084720078]
+material = SubResource("CanvasItemMaterial_5rirt")
+position = Vector2(736.0001, 488.00012)
+scale = Vector2(0.46944445, 0.46944445)
+texture = ExtResource("81_5rirt")
 
 [node name="Final_1" type="Button" parent="." unique_id=474275960]
 material = SubResource("CanvasItemMaterial_0u5xp")
-offset_left = 581.0
-offset_top = 326.0
-offset_right = 1317.0
-offset_bottom = 1062.0
-scale = Vector2(0.33706233, 0.33706233)
+offset_left = 663.0
+offset_top = 337.0
+offset_right = 1399.0
+offset_bottom = 1073.0
+scale = Vector2(0.19422361, 0.19422361)
 theme_override_styles/normal = SubResource("StyleBoxFlat_0u5xp")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_7roni")
 theme_override_styles/hover = SubResource("StyleBoxFlat_grxou")
 icon = ExtResource("77_grxou")
+
+[node name="L1Final Trigger" type="Area2D" parent="." unique_id=80117106 node_paths=PackedStringArray("popup_screen")]
+position = Vector2(82, 11)
+scale = Vector2(0.5762246, 0.5762246)
+script = ExtResource("73_r3qs7")
+popup_screen = NodePath("../L1Final Screen")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="L1Final Trigger" unique_id=1859471379]
+position = Vector2(1134.9741, 692.4383)
+polygon = PackedVector2Array(-52.06311, 88.50714, -52.06311, 91.97797, 50.327515, 91.97797, 50.327515, 88.50714, 62.475464, 88.50714, 62.475464, 83.30084, 65.94641, 83.30084, 65.94641, 72.88818, 62.475464, 72.88818, 62.475464, 67.681885, 59.00464, 67.681885, 60.740112, -55.533936, 55.533813, -55.533936, 55.533813, -69.41742, 52.062866, -69.41742, 52.062866, -72.888245, 46.856567, -72.888245, 46.856567, -76.35913, 43.385742, -76.35913, 43.385742, -81.56543, 38.179443, -81.56543, 38.179443, -85.036316, 31.23767, -85.036316, 31.23767, -90.242615, 19.0896, -90.242615, 19.0896, -93.7135, -19.089966, -93.7135, -19.089966, -90.242615, -31.237915, -90.242615, -31.237915, -86.77173, -39.91516, -86.77173, -39.91516, -81.56543, -43.385986, -81.56543, -43.385986, -76.35913, -48.592285, -78.09454, -48.592285, -72.888245, -52.06311, -72.888245, -52.06311, -69.41742, -57.26941, -69.41742, -57.26941, -57.26935, -60.740356, -55.533936, -60.740356, 65.94647, -60.740356, 67.681885, -64.21118, 67.681885, -64.21118, 71.15277, -67.68213, 71.15277, -67.68213, 83.30084, -65.946655, 83.30084, -64.21118, 83.30084, -64.21118, 88.50714)
 
 [node name="next_room Trigger" type="Area2D" parent="." unique_id=986117763]
 
@@ -12298,6 +12309,6 @@ texture = ExtResource("77_7roni")
 [connection signal="pressed" from="L1Final Screen/Panel/check" to="L1Final Screen" method="_on_check_pressed"]
 [connection signal="pressed" from="L1Final Screen/Panel/Button3" to="L1Final Screen" method="_on_button_3_pressed"]
 [connection signal="pressed" from="L1Final Screen/Panel2/Button" to="L1Final Trigger" method="_on_button_pressed"]
-[connection signal="mouse_entered" from="L1Final Trigger" to="L1Final Trigger" method="_on_mouse_entered"]
 [connection signal="pressed" from="Final_1" to="L1Final Trigger" method="_on_final_1_pressed"]
+[connection signal="mouse_entered" from="L1Final Trigger" to="L1Final Trigger" method="_on_mouse_entered"]
 [connection signal="body_entered" from="next_room Trigger" to="Player" method="_on_next_room_trigger_body_entered"]
