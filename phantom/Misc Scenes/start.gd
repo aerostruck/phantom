@@ -13,3 +13,7 @@ func _process(delta: float) -> void:
 
 func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file("res://Misc Scenes/story.tscn")
+
+
+func _on_howto_play_pressed() -> void:
+	get_tree().change_scene_to_file("res://Misc Scenes/htp.tscn")

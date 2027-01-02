@@ -17,22 +17,36 @@
 [ext_resource type="FontFile" uid="uid://2v2wepykf1yh" path="res://Fonts/Orbitron/static/Orbitron-ExtraBold.ttf" id="9_ydv0w"]
 [ext_resource type="Script" uid="uid://36wkcrimgtcs" path="res://leveltimer.gd" id="10_bc0qe"]
 [ext_resource type="Script" uid="uid://ic7psswsiew5" path="res://l_2p_1_screen.gd" id="11_ol5p6"]
+[ext_resource type="Texture2D" uid="uid://cgiwi5ihiv55b" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d.png" id="12_jsfu4"]
 [ext_resource type="Script" uid="uid://bpu3rkxhhpjjr" path="res://l_2p_1_trigger.gd" id="12_vdo4q"]
+[ext_resource type="Texture2D" uid="uid://m35k1xao473v" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy.png" id="13_auhfq"]
+[ext_resource type="Texture2D" uid="uid://boo1nvubgvuwy" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 2.png" id="14_psyfs"]
 [ext_resource type="Script" uid="uid://b1j86iexrd7eq" path="res://l_2p_2_trigger.gd" id="15_4vpdd"]
+[ext_resource type="Texture2D" uid="uid://chppl4d4xcl52" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 3.png" id="15_6dtxw"]
 [ext_resource type="Script" uid="uid://bdid2ajnylheo" path="res://l_2p_2_screen.gd" id="15_6216m"]
+[ext_resource type="Texture2D" uid="uid://csucvjhbixgfp" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 4.png" id="16_a77mi"]
 [ext_resource type="Texture2D" uid="uid://b26rx3knpkywx" path="res://Assets/pixil-layer-Background (31).png" id="16_lbl28"]
+[ext_resource type="Texture2D" uid="uid://ccwjixfgpcj0c" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 5.png" id="17_bn8kc"]
 [ext_resource type="Texture2D" uid="uid://n4hncd783stm" path="res://Assets/pixil-layer-Background (32).png" id="17_gqsxl"]
 [ext_resource type="Texture2D" uid="uid://ggotfk3kkt8b" path="res://Assets/pixil-layer-Background (30).png" id="18_u4cue"]
+[ext_resource type="Texture2D" uid="uid://1rc8e3wwqqpa" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 6.png" id="18_vs4dr"]
+[ext_resource type="Texture2D" uid="uid://c14unseygqfw1" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 7.png" id="19_4q8sp"]
 [ext_resource type="Texture2D" uid="uid://dw0n4a3liy6e4" path="res://Assets/pixil-layer-Background (29).png" id="19_vvilg"]
 [ext_resource type="Texture2D" uid="uid://mle21spvoanu" path="res://Assets/pixil-layer-Background (28).png" id="20_3ujfn"]
+[ext_resource type="Texture2D" uid="uid://bvubn4ifqhnpj" path="res://Assets/Keys/d970ed62-7801-4524-a12c-f7a7fbe2024d copy 8.png" id="20_bvi1p"]
 [ext_resource type="Texture2D" uid="uid://ck0y2i44prf00" path="res://Assets/pixil-layer-Background (33).png" id="21_tdtv1"]
+[ext_resource type="Texture2D" uid="uid://cjgkc43ql8db3" path="res://Assets/Keys/pixil-layer-Background (7).png" id="21_y1x1m"]
+[ext_resource type="Texture2D" uid="uid://bmrvluomubeqa" path="res://Assets/Keys/pixil-layer-Background (8).png" id="22_cq6q5"]
 [ext_resource type="Texture2D" uid="uid://2fvvyh8lcaql" path="res://Assets/pixil-layer-Background (34).png" id="22_vwuv8"]
+[ext_resource type="Texture2D" uid="uid://8p1qiymvsn1j" path="res://Assets/Keys/pixil-layer-Background (9).png" id="23_4uojd"]
 [ext_resource type="Texture2D" uid="uid://cd4el5nolkbr2" path="res://Assets/pixil-layer-Background (35).png" id="23_08dkn"]
+[ext_resource type="FontFile" uid="uid://crggu6eb76i67" path="res://Fonts/VT323-Regular.ttf" id="24_bncjv"]
 [ext_resource type="Texture2D" uid="uid://dmomuut2p2xeh" path="res://Assets/pixil-layer-Background (36).png" id="24_cf22k"]
 [ext_resource type="FontFile" uid="uid://d30us47r5vr8q" path="res://Fonts/Teko/Teko-VariableFont_wght.ttf" id="25_03c5i"]
 [ext_resource type="Texture2D" uid="uid://byhbm4xkebduq" path="res://Assets/rolled-old-paper-pixel-art-style_505135-83.png" id="27_cui6r"]
 [ext_resource type="Texture2D" uid="uid://gxli82n5w7mn" path="res://Assets/plant-in-the-pot-with-pixel-art-style-vector.png" id="33_08dkn"]
 [ext_resource type="Script" uid="uid://cu35b6q6nq6s7" path="res://l_2p_3_trigger.gd" id="33_cf22k"]
+[ext_resource type="Script" uid="uid://q6ko03ll1vyl" path="res://l_2p_3_screen.gd" id="33_m8sas"]
 [ext_resource type="FontFile" uid="uid://cbwon5vgw6g2x" path="res://Fonts/Teko/static/Teko-Medium.ttf" id="74_nk8wb"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e6hjw"]
@@ -11772,7 +11786,7 @@ position = Vector2(149.625, 538)
 shape = SubResource("RectangleShape2D_u66ux")
 
 [node name="L2P3 Screen" type="CanvasLayer" parent="." unique_id=1469806500]
-visible = false
+script = ExtResource("33_m8sas")
 
 [node name="Panel" type="Panel" parent="L2P3 Screen" unique_id=1432632945]
 offset_left = 34.0
@@ -11780,18 +11794,6 @@ offset_top = 47.0
 offset_right = 1141.0
 offset_bottom = 621.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_l7adx")
-
-[node name="Label" type="Label" parent="L2P3 Screen/Panel" unique_id=481732703]
-visible = false
-layout_mode = 1
-anchors_preset = -1
-offset_left = 389.0
-offset_top = 68.0
-offset_right = 728.0
-offset_bottom = 206.0
-theme_override_fonts/font = ExtResource("9_ydv0w")
-theme_override_font_sizes/font_size = 109
-text = "TEST"
 
 [node name="Button" type="Button" parent="L2P3 Screen/Panel" unique_id=1859890533]
 layout_mode = 1
@@ -11804,6 +11806,134 @@ theme_override_colors/font_color = Color(0.5073463, 0.050612703, 0.15189838, 1)
 theme_override_font_sizes/font_size = 25
 theme_override_styles/normal = SubResource("StyleBoxFlat_vdo4q")
 text = "X"
+
+[node name="GridContainer" type="GridContainer" parent="L2P3 Screen/Panel" unique_id=1492827930]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 97.0
+offset_right = 688.0
+offset_bottom = 903.0
+scale = Vector2(0.5389584, 0.5389584)
+columns = 3
+
+[node name="1" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1232331471]
+layout_mode = 2
+texture_normal = ExtResource("12_jsfu4")
+
+[node name="2" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1877682037]
+layout_mode = 2
+texture_normal = ExtResource("13_auhfq")
+
+[node name="3" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=809672744]
+layout_mode = 2
+texture_normal = ExtResource("14_psyfs")
+
+[node name="4" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=634558914]
+layout_mode = 2
+texture_normal = ExtResource("15_6dtxw")
+
+[node name="5" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1802629178]
+layout_mode = 2
+texture_normal = ExtResource("16_a77mi")
+
+[node name="6" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=504906669]
+layout_mode = 2
+texture_normal = ExtResource("17_bn8kc")
+
+[node name="7" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1212523965]
+layout_mode = 2
+texture_normal = ExtResource("18_vs4dr")
+
+[node name="8" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=197781643]
+layout_mode = 2
+texture_normal = ExtResource("19_4q8sp")
+
+[node name="9" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1450058229]
+layout_mode = 2
+texture_normal = ExtResource("20_bvi1p")
+
+[node name="0" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=1263524085]
+layout_mode = 2
+texture_normal = ExtResource("21_y1x1m")
+
+[node name="CLR" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=976385431]
+layout_mode = 2
+texture_normal = ExtResource("22_cq6q5")
+
+[node name="OK" type="TextureButton" parent="L2P3 Screen/Panel/GridContainer" unique_id=640092605]
+layout_mode = 2
+texture_normal = ExtResource("23_4uojd")
+
+[node name="Label" type="Label" parent="L2P3 Screen/Panel" unique_id=916223709]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 55.0
+offset_right = 1016.0
+offset_bottom = 169.0
+theme_override_fonts/font = ExtResource("25_03c5i")
+theme_override_font_sizes/font_size = 25
+text = "FIRST DIGIT:
+TAKE THE NUMBER OF COLORS IN THE RAINBOW, ADD THE NUMBER OF SIDS ON A PENTAGON AND DIVIDE BY TWO. (6)"
+autowrap_mode = 2
+
+[node name="enter" type="Label" parent="L2P3 Screen/Panel" unique_id=2019032771]
+layout_mode = 0
+offset_left = 121.0
+offset_top = 45.0
+offset_right = 383.0
+offset_bottom = 138.0
+theme_override_fonts/font = ExtResource("24_bncjv")
+theme_override_font_sizes/font_size = 45
+text = "__ __ __ __ __"
+autowrap_mode = 2
+
+[node name="Label2" type="Label" parent="L2P3 Screen/Panel" unique_id=694935260]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 177.0
+offset_right = 1053.0
+offset_bottom = 252.0
+theme_override_fonts/font = ExtResource("25_03c5i")
+theme_override_font_sizes/font_size = 25
+text = "SECOND DIGIT:
+TAKE THE NUMBER OF LEGS ON A  DODECAGON AND SUBTRACT THREE. (9)"
+autowrap_mode = 2
+
+[node name="Label3" type="Label" parent="L2P3 Screen/Panel" unique_id=13619307]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 260.0
+offset_right = 1053.0
+offset_bottom = 335.0
+theme_override_fonts/font = ExtResource("25_03c5i")
+theme_override_font_sizes/font_size = 25
+text = "THIRD DIGIT:
+THE ONLY EVEN PRIME NUMBER, ALSO KNOWN AS THE NUMBER OF MOONS ON MARS. (2)."
+autowrap_mode = 2
+
+[node name="Label4" type="Label" parent="L2P3 Screen/Panel" unique_id=1474831142]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 343.0
+offset_right = 1053.0
+offset_bottom = 418.0
+theme_override_fonts/font = ExtResource("25_03c5i")
+theme_override_font_sizes/font_size = 25
+text = "FOURTH DIGIT:
+TAKE THE NUMBER OF SIDES ON AN OCTAGON AND MULTIPLY BY 3 AND DIVIDE BY 6. (4)"
+autowrap_mode = 2
+
+[node name="Label5" type="Label" parent="L2P3 Screen/Panel" unique_id=1982282942]
+layout_mode = 0
+offset_left = 461.0
+offset_top = 427.0
+offset_right = 1053.0
+offset_bottom = 502.0
+theme_override_fonts/font = ExtResource("25_03c5i")
+theme_override_font_sizes/font_size = 25
+text = "FIFTH DIGIT:
+THE NUMBER OF POTTED PLANTS IN THE ROOM. (3)"
+autowrap_mode = 2
 
 [node name="Scroll_3" type="Button" parent="." unique_id=1893368626]
 material = SubResource("CanvasItemMaterial_4sbp3")
@@ -12010,6 +12140,7 @@ texture = ExtResource("33_08dkn")
 [connection signal="pressed" from="L2P2 Screen/Panel/Button" to="L2P2 Trigger" method="_on_button_pressed"]
 [connection signal="pressed" from="Scroll_2" to="L2P2 Trigger" method="_on_scroll_2_pressed"]
 [connection signal="mouse_entered" from="L2P2 Trigger" to="L2P2 Trigger" method="_on_mouse_entered"]
+[connection signal="pressed" from="L2P3 Screen/Panel/Button" to="L2P3 Trigger" method="_on_button_pressed"]
 [connection signal="pressed" from="Scroll_3" to="L2P3 Trigger" method="_on_scroll_3_pressed"]
 [connection signal="mouse_entered" from="L2P3 Trigger" to="L2P3 Trigger" method="_on_mouse_entered"]
 [connection signal="mouse_entered" from="L2P4 Trigger" to="L2P4 Trigger" method="_on_mouse_entered"]

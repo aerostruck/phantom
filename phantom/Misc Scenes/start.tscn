@@ -8363,4 +8363,5 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_m8xys")
 theme_override_styles/hover = SubResource("StyleBoxFlat_gkrf3")
 text = "Start"
 
+[connection signal="pressed" from="HowtoPlay" to="." method="_on_howto_play_pressed"]
 [connection signal="pressed" from="Start" to="." method="_on_start_pressed"]
